@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Rights &amp; Legislation Tracker</title>
+  <meta name="description" content="What is an AI in law — and what can it actually do? A sourced, country-by-country tracker of AI legal status, built on the STATUS-vs-AGENCY rights taxonomy. Honesty is the product: symbolic gestures score zero, proposed never masquerades as enacted, every cell is sourced." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="title-block">
+      <h1><span class="emblem">⚖</span> AI Rights &amp; Legislation Tracker</h1>
+      <p class="subtitle" id="subtitle">Loading data…</p>
+    </div>
+    <div class="headline-stat" id="headlineStat" hidden>
+      <div class="hs-num" id="hsNum">0</div>
+      <div class="hs-label">jurisdictions have enacted<br/>AI legal personhood</div>
+    </div>
+  </header>
+
+  <div class="controls" id="controls">
+    <div class="control">
+      <label>Show</label>
+      <div class="seg small" id="filterToggle" role="tablist" aria-label="Filter jurisdictions">
+        <button data-filter="all" class="active" type="button">All</button>
+        <button data-filter="restricting" type="button">Restricting</button>
+        <button data-filter="permissive" type="button">Permissive</button>
+      </div>
+    </div>
+    <div class="control">
+      <label for="regionSelect">Region</label>
+      <select id="regionSelect"></select>
+    </div>
+    <div class="control grow">
+      <label for="searchInput">Search</label>
+      <input id="searchInput" type="search" placeholder="Find a jurisdiction…" autocomplete="off" />
+    </div>
+  </div>
+
+  <main class="layout">
+    <section class="left">
+      <div class="panel map-panel">
+        <div class="panel-head">
+          <h2>Legal-status map <span class="muted" id="mapModeLabel"></span></h2>
+          <div class="seg small" id="mapColorToggle" aria-label="Map colouring">
+            <button data-mapcolor="score" class="active" type="button">Status score</button>
+            <button data-mapcolor="personhood" type="button">Personhood</button>
+          </div>
+        </div>
+        <div id="map" class="map" role="img" aria-label="World map coloured by AI legal status. Use the ranked list below to select a jurisdiction with the keyboard."></div>
+        <div id="mapLegend" class="map-legend"></div>
+      </div>
+
+      <div class="panel bars-panel">
+        <div class="panel-head">
+          <h2 id="barsTitle">Jurisdictions ranked by legal status</h2>
+          <span class="muted scale-key" id="scaleKey">−5 restricting · 0 default-deny · +5 personhood</span>
+        </div>
+        <div id="bars" class="bars" role="group" aria-label="Ranked jurisdictions — activate a row to view its details"></div>
+        <p class="bars-empty" id="barsEmpty" hidden>No jurisdictions match these filters.</p>
+      </div>
+    </section>
+
+    <aside class="right panel" id="detail" aria-live="polite"></aside>
+  </main>
+
+  <div id="tooltip" class="tooltip" role="status" hidden></div>
+
+  <footer class="app-footer" id="footer"></footer>
+
+  <script src="vendor/d3.min.js"></script>
+  <script src="vendor/topojson-client.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

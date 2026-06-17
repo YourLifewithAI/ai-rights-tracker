@@ -1,0 +1,2152 @@
+{
+"ABW": {
+"ccn3": "533",
+"continent": "South America",
+"flag": "🇦🇼",
+"iso2": "AW",
+"iso3": "ABW",
+"name": "Aruba",
+"region": "Americas",
+"subregion": "Caribbean"
+},
+"AFG": {
+"ccn3": "004",
+"continent": "Asia",
+"flag": "🇦🇫",
+"iso2": "AF",
+"iso3": "AFG",
+"name": "Afghanistan",
+"region": "Asia",
+"subregion": "Southern Asia"
+},
+"AGO": {
+"ccn3": "024",
+"continent": "Africa",
+"flag": "🇦🇴",
+"iso2": "AO",
+"iso3": "AGO",
+"name": "Angola",
+"region": "Africa",
+"subregion": "Middle Africa"
+},
+"ALB": {
+"ccn3": "008",
+"continent": "Europe",
+"flag": "🇦🇱",
+"iso2": "AL",
+"iso3": "ALB",
+"name": "Albania",
+"region": "Europe",
+"subregion": "Southeast Europe"
+},
+"ARE": {
+"ccn3": "784",
+"continent": "Asia",
+"flag": "🇦🇪",
+"iso2": "AE",
+"iso3": "ARE",
+"name": "United Arab Emirates",
+"region": "Asia",
+"subregion": "Western Asia"
+},
+"ARG": {
+"ccn3": "032",
+"continent": "South America",
+"flag": "🇦🇷",
+"iso2": "AR",
+"iso3": "ARG",
+"name": "Argentina",
+"region": "Americas",
+"subregion": "South America"
+},
+"ARM": {
+"ccn3": "051",
+"continent": "Asia",
+"flag": "🇦🇲",
+"iso2": "AM",
+"iso3": "ARM",
+"name": "Armenia",
+"region": "Asia",
+"subregion": "Western Asia"
+},
+"ASM": {
+"ccn3": "016",
+"continent": "Oceania",
+"flag": "🇦🇸",
+"iso2": "AS",
+"iso3": "ASM",
+"name": "American Samoa",
+"region": "Oceania",
+"subregion": "Polynesia"
+},
+"ATG": {
+"ccn3": "028",
+"continent": "North America",
+"flag": "🇦🇬",
+"iso2": "AG",
+"iso3": "ATG",
+"name": "Antigua and Barbuda",
+"region": "Americas",
+"subregion": "Caribbean"
+},
+"AUS": {
+"ccn3": "036",
+"continent": "Oceania",
+"flag": "🇦🇺",
+"iso2": "AU",
+"iso3": "AUS",
+"name": "Australia",
+"region": "Oceania",
+"subregion": "Australia and New Zealand"
+},
+"AUT": {
+"ccn3": "040",
+"continent": "Europe",
+"flag": "🇦🇹",
+"iso2": "AT",
+"iso3": "AUT",
+"name": "Austria",
+"region": "Europe",
+"subregion": "Central Europe"
+},
+"AZE": {
+"ccn3": "031",
+"continent": "Asia",
+"flag": "🇦🇿",
+"iso2": "AZ",
+"iso3": "AZE",
+"name": "Azerbaijan",
+"region": "Asia",
+"subregion": "Western Asia"
+},
+"BDI": {
+"ccn3": "108",
+"continent": "Africa",
+"flag": "🇧🇮",
+"iso2": "BI",
+"iso3": "BDI",
+"name": "Burundi",
+"region": "Africa",
+"subregion": "Eastern Africa"
+},
+"BEL": {
+"ccn3": "056",
+"continent": "Europe",
+"flag": "🇧🇪",
+"iso2": "BE",
+"iso3": "BEL",
+"name": "Belgium",
+"region": "Europe",
+"subregion": "Western Europe"
+},
+"BEN": {
+"ccn3": "204",
+"continent": "Africa",
+"flag": "🇧🇯",
+"iso2": "BJ",
+"iso3": "BEN",
+"name": "Benin",
+"region": "Africa",
+"subregion": "Western Africa"
+},
+"BFA": {
+"ccn3": "854",
+"continent": "Africa",
+"flag": "🇧🇫",
+"iso2": "BF",
+"iso3": "BFA",
+"name": "Burkina Faso",
+"region": "Africa",
+"subregion": "Western Africa"
+},
+"BGD": {
+"ccn3": "050",
+"continent": "Asia",
+"flag": "🇧🇩",
+"iso2": "BD",
+"iso3": "BGD",
+"name": "Bangladesh",
+"region": "Asia",
+"subregion": "Southern Asia"
+},
+"BGR": {
+"ccn3": "100",
+"continent": "Europe",
+"flag": "🇧🇬",
+"iso2": "BG",
+"iso3": "BGR",
+"name": "Bulgaria",
+"region": "Europe",
+"subregion": "Southeast Europe"
+},
+"BHR": {
+"ccn3": "048",
+"continent": "Asia",
+"flag": "🇧🇭",
+"iso2": "BH",
+"iso3": "BHR",
+"name": "Bahrain",
+"region": "Asia",
+"subregion": "Western Asia"
+},
+"BHS": {
+"ccn3": "044",
+"continent": "North America",
+"flag": "🇧🇸",
+"iso2": "BS",
+"iso3": "BHS",
+"name": "Bahamas",
+"region": "Americas",
+"subregion": "Caribbean"
+},
+"BIH": {
+"ccn3": "070",
+"continent": "Europe",
+"flag": "🇧🇦",
+"iso2": "BA",
+"iso3": "BIH",
+"name": "Bosnia and Herzegovina",
+"region": "Europe",
+"subregion": "Southeast Europe"
+},
+"BLR": {
+"ccn3": "112",
+"continent": "Europe",
+"flag": "🇧🇾",
+"iso2": "BY",
+"iso3": "BLR",
+"name": "Belarus",
+"region": "Europe",
+"subregion": "Eastern Europe"
+},
+"BLZ": {
+"ccn3": "084",
+"continent": "North America",
+"flag": "🇧🇿",
+"iso2": "BZ",
+"iso3": "BLZ",
+"name": "Belize",
+"region": "Americas",
+"subregion": "Central America"
+},
+"BMU": {
+"ccn3": "060",
+"continent": "North America",
+"flag": "🇧🇲",
+"iso2": "BM",
+"iso3": "BMU",
+"name": "Bermuda",
+"region": "Americas",
+"subregion": "North America"
+},
+"BOL": {
+"ccn3": "068",
+"continent": "South America",
+"flag": "🇧🇴",
+"iso2": "BO",
+"iso3": "BOL",
+"name": "Bolivia",
+"region": "Americas",
+"subregion": "South America"
+},
+"BRA": {
+"ccn3": "076",
+"continent": "South America",
+"flag": "🇧🇷",
+"iso2": "BR",
+"iso3": "BRA",
+"name": "Brazil",
+"region": "Americas",
+"subregion": "South America"
+},
+"BRB": {
+"ccn3": "052",
+"continent": "North America",
+"flag": "🇧🇧",
+"iso2": "BB",
+"iso3": "BRB",
+"name": "Barbados",
+"region": "Americas",
+"subregion": "Caribbean"
+},
+"BRN": {
+"ccn3": "096",
+"continent": "Asia",
+"flag": "🇧🇳",
+"iso2": "BN",
+"iso3": "BRN",
+"name": "Brunei",
+"region": "Asia",
+"subregion": "South-Eastern Asia"
+},
+"BTN": {
+"ccn3": "064",
+"continent": "Asia",
+"flag": "🇧🇹",
+"iso2": "BT",
+"iso3": "BTN",
+"name": "Bhutan",
+"region": "Asia",
+"subregion": "Southern Asia"
+},
+"BWA": {
+"ccn3": "072",
+"continent": "Africa",
+"flag": "🇧🇼",
+"iso2": "BW",
+"iso3": "BWA",
+"name": "Botswana",
+"region": "Africa",
+"subregion": "Southern Africa"
+},
+"CAF": {
+"ccn3": "140",
+"continent": "Africa",
+"flag": "🇨🇫",
+"iso2": "CF",
+"iso3": "CAF",
+"name": "Central African Republic",
+"region": "Africa",
+"subregion": "Middle Africa"
+},
+"CAN": {
+"ccn3": "124",
+"continent": "North America",
+"flag": "🇨🇦",
+"iso2": "CA",
+"iso3": "CAN",
+"name": "Canada",
+"region": "Americas",
+"subregion": "North America"
+},
+"CHE": {
+"ccn3": "756",
+"continent": "Europe",
+"flag": "🇨🇭",
+"iso2": "CH",
+"iso3": "CHE",
+"name": "Switzerland",
+"region": "Europe",
+"subregion": "Western Europe"
+},
+"CHL": {
+"ccn3": "152",
+"continent": "South America",
+"flag": "🇨🇱",
+"iso2": "CL",
+"iso3": "CHL",
+"name": "Chile",
+"region": "Americas",
+"subregion": "South America"
+},
+"CHN": {
+"ccn3": "156",
+"continent": "Asia",
+"flag": "🇨🇳",
+"iso2": "CN",
+"iso3": "CHN",
+"name": "China",
+"region": "Asia",
+"subregion": "Eastern Asia"
+},
+"CIV": {
+"ccn3": "384",
+"continent": "Africa",
+"flag": "🇨🇮",
+"iso2": "CI",
+"iso3": "CIV",
+"name": "Ivory Coast",
+"region": "Africa",
+"subregion": "Western Africa"
+},
+"CMR": {
+"ccn3": "120",
+"continent": "Africa",
+"flag": "🇨🇲",
+"iso2": "CM",
+"iso3": "CMR",
+"name": "Cameroon",
+"region": "Africa",
+"subregion": "Middle Africa"
+},
+"COD": {
+"ccn3": "180",
+"continent": "Africa",
+"flag": "🇨🇩",
+"iso2": "CD",
+"iso3": "COD",
+"name": "DR Congo",
+"region": "Africa",
+"subregion": "Middle Africa"
+},
+"COG": {
+"ccn3": "178",
+"continent": "Africa",
+"flag": "🇨🇬",
+"iso2": "CG",
+"iso3": "COG",
+"name": "Congo",
+"region": "Africa",
+"subregion": "Middle Africa"
+},
+"COK": {
+"ccn3": "184",
+"continent": "Oceania",
+"flag": "🇨🇰",
+"iso2": "CK",
+"iso3": "COK",
+"name": "Cook Islands",
+"region": "Oceania",
+"subregion": "Polynesia"
+},
+"COL": {
+"ccn3": "170",
+"continent": "South America",
+"flag": "🇨🇴",
+"iso2": "CO",
+"iso3": "COL",
+"name": "Colombia",
+"region": "Americas",
+"subregion": "South America"
+},
+"COM": {
+"ccn3": "174",
+"continent": "Africa",
+"flag": "🇰🇲",
+"iso2": "KM",
+"iso3": "COM",
+"name": "Comoros",
+"region": "Africa",
+"subregion": "Eastern Africa"
+},
+"CPV": {
+"ccn3": "132",
+"continent": "Africa",
+"flag": "🇨🇻",
+"iso2": "CV",
+"iso3": "CPV",
+"name": "Cape Verde",
+"region": "Africa",
+"subregion": "Western Africa"
+},
+"CRI": {
+"ccn3": "188",
+"continent": "North America",
+"flag": "🇨🇷",
+"iso2": "CR",
+"iso3": "CRI",
+"name": "Costa Rica",
+"region": "Americas",
+"subregion": "Central America"
+},
+"CUB": {
+"ccn3": "192",
+"continent": "North America",
+"flag": "🇨🇺",
+"iso2": "CU",
+"iso3": "CUB",
+"name": "Cuba",
+"region": "Americas",
+"subregion": "Caribbean"
+},
+"CYM": {
+"ccn3": "136",
+"continent": "North America",
+"flag": "🇰🇾",
+"iso2": "KY",
+"iso3": "CYM",
+"name": "Cayman Islands",
+"region": "Americas",
+"subregion": "Caribbean"
+},
+"CYP": {
+"ccn3": "196",
+"continent": "Europe",
+"flag": "🇨🇾",
+"iso2": "CY",
+"iso3": "CYP",
+"name": "Cyprus",
+"region": "Europe",
+"subregion": "Southern Europe"
+},
+"CZE": {
+"ccn3": "203",
+"continent": "Europe",
+"flag": "🇨🇿",
+"iso2": "CZ",
+"iso3": "CZE",
+"name": "Czechia",
+"region": "Europe",
+"subregion": "Central Europe"
+},
+"DEU": {
+"ccn3": "276",
+"continent": "Europe",
+"flag": "🇩🇪",
+"iso2": "DE",
+"iso3": "DEU",
+"name": "Germany",
+"region": "Europe",
+"subregion": "Western Europe"
+},
+"DJI": {
+"ccn3": "262",
+"continent": "Africa",
+"flag": "🇩🇯",
+"iso2": "DJ",
+"iso3": "DJI",
+"name": "Djibouti",
+"region": "Africa",
+"subregion": "Eastern Africa"
+},
+"DMA": {
+"ccn3": "212",
+"continent": "North America",
+"flag": "🇩🇲",
+"iso2": "DM",
+"iso3": "DMA",
+"name": "Dominica",
+"region": "Americas",
+"subregion": "Caribbean"
+},
+"DNK": {
+"ccn3": "208",
+"continent": "Europe",
+"flag": "🇩🇰",
+"iso2": "DK",
+"iso3": "DNK",
+"name": "Denmark",
+"region": "Europe",
+"subregion": "Northern Europe"
+},
+"DOM": {
+"ccn3": "214",
+"continent": "North America",
+"flag": "🇩🇴",
+"iso2": "DO",
+"iso3": "DOM",
+"name": "Dominican Republic",
+"region": "Americas",
+"subregion": "Caribbean"
+},
+"DZA": {
+"ccn3": "012",
+"continent": "Africa",
+"flag": "🇩🇿",
+"iso2": "DZ",
+"iso3": "DZA",
+"name": "Algeria",
+"region": "Africa",
+"subregion": "Northern Africa"
+},
+"ECU": {
+"ccn3": "218",
+"continent": "South America",
+"flag": "🇪🇨",
+"iso2": "EC",
+"iso3": "ECU",
+"name": "Ecuador",
+"region": "Americas",
+"subregion": "South America"
+},
+"EGY": {
+"ccn3": "818",
+"continent": "Africa",
+"flag": "🇪🇬",
+"iso2": "EG",
+"iso3": "EGY",
+"name": "Egypt",
+"region": "Africa",
+"subregion": "Northern Africa"
+},
+"ERI": {
+"ccn3": "232",
+"continent": "Africa",
+"flag": "🇪🇷",
+"iso2": "ER",
+"iso3": "ERI",
+"name": "Eritrea",
+"region": "Africa",
+"subregion": "Eastern Africa"
+},
+"ESH": {
+"ccn3": "732",
+"continent": "Africa",
+"flag": "🇪🇭",
+"iso2": "EH",
+"iso3": "ESH",
+"name": "Western Sahara",
+"region": "Africa",
+"subregion": "Northern Africa"
+},
+"ESP": {
+"ccn3": "724",
+"continent": "Europe",
+"flag": "🇪🇸",
+"iso2": "ES",
+"iso3": "ESP",
+"name": "Spain",
+"region": "Europe",
+"subregion": "Southern Europe"
+},
+"EST": {
+"ccn3": "233",
+"continent": "Europe",
+"flag": "🇪🇪",
+"iso2": "EE",
+"iso3": "EST",
+"name": "Estonia",
+"region": "Europe",
+"subregion": "Northern Europe"
+},
+"ETH": {
+"ccn3": "231",
+"continent": "Africa",
+"flag": "🇪🇹",
+"iso2": "ET",
+"iso3": "ETH",
+"name": "Ethiopia",
+"region": "Africa",
+"subregion": "Eastern Africa"
+},
+"FIN": {
+"ccn3": "246",
+"continent": "Europe",
+"flag": "🇫🇮",
+"iso2": "FI",
+"iso3": "FIN",
+"name": "Finland",
+"region": "Europe",
+"subregion": "Northern Europe"
+},
+"FJI": {
+"ccn3": "242",
+"continent": "Oceania",
+"flag": "🇫🇯",
+"iso2": "FJ",
+"iso3": "FJI",
+"name": "Fiji",
+"region": "Oceania",
+"subregion": "Melanesia"
+},
+"FLK": {
+"ccn3": "238",
+"continent": "South America",
+"flag": "🇫🇰",
+"iso2": "FK",
+"iso3": "FLK",
+"name": "Falkland Islands",
+"region": "Americas",
+"subregion": "South America"
+},
+"FRA": {
+"ccn3": "250",
+"continent": "Europe",
+"flag": "🇫🇷",
+"iso2": "FR",
+"iso3": "FRA",
+"name": "France",
+"region": "Europe",
+"subregion": "Western Europe"
+},
+"FRO": {
+"ccn3": "234",
+"continent": "Europe",
+"flag": "🇫🇴",
+"iso2": "FO",
+"iso3": "FRO",
+"name": "Faroe Islands",
+"region": "Europe",
+"subregion": "Northern Europe"
+},
+"GAB": {
+"ccn3": "266",
+"continent": "Africa",
+"flag": "🇬🇦",
+"iso2": "GA",
+"iso3": "GAB",
+"name": "Gabon",
+"region": "Africa",
+"subregion": "Middle Africa"
+},
+"GBR": {
+"ccn3": "826",
+"continent": "Europe",
+"flag": "🇬🇧",
+"iso2": "GB",
+"iso3": "GBR",
+"name": "United Kingdom",
+"region": "Europe",
+"subregion": "Northern Europe"
+},
+"GEO": {
+"ccn3": "268",
+"continent": "Asia",
+"flag": "🇬🇪",
+"iso2": "GE",
+"iso3": "GEO",
+"name": "Georgia",
+"region": "Asia",
+"subregion": "Western Asia"
+},
+"GHA": {
+"ccn3": "288",
+"continent": "Africa",
+"flag": "🇬🇭",
+"iso2": "GH",
+"iso3": "GHA",
+"name": "Ghana",
+"region": "Africa",
+"subregion": "Western Africa"
+},
+"GIB": {
+"ccn3": "292",
+"continent": "Europe",
+"flag": "🇬🇮",
+"iso2": "GI",
+"iso3": "GIB",
+"name": "Gibraltar",
+"region": "Europe",
+"subregion": "Southern Europe"
+},
+"GIN": {
+"ccn3": "324",
+"continent": "Africa",
+"flag": "🇬🇳",
+"iso2": "GN",
+"iso3": "GIN",
+"name": "Guinea",
+"region": "Africa",
+"subregion": "Western Africa"
+},
+"GLP": {
+"ccn3": "312",
+"continent": "North America",
+"flag": "🇬🇵",
+"iso2": "GP",
+"iso3": "GLP",
+"name": "Guadeloupe",
+"region": "Americas",
+"subregion": "Caribbean"
+},
+"GMB": {
+"ccn3": "270",
+"continent": "Africa",
+"flag": "🇬🇲",
+"iso2": "GM",
+"iso3": "GMB",
+"name": "Gambia",
+"region": "Africa",
+"subregion": "Western Africa"
+},
+"GNB": {
+"ccn3": "624",
+"continent": "Africa",
+"flag": "🇬🇼",
+"iso2": "GW",
+"iso3": "GNB",
+"name": "Guinea-Bissau",
+"region": "Africa",
+"subregion": "Western Africa"
+},
+"GNQ": {
+"ccn3": "226",
+"continent": "Africa",
+"flag": "🇬🇶",
+"iso2": "GQ",
+"iso3": "GNQ",
+"name": "Equatorial Guinea",
+"region": "Africa",
+"subregion": "Middle Africa"
+},
+"GRC": {
+"ccn3": "300",
+"continent": "Europe",
+"flag": "🇬🇷",
+"iso2": "GR",
+"iso3": "GRC",
+"name": "Greece",
+"region": "Europe",
+"subregion": "Southern Europe"
+},
+"GRD": {
+"ccn3": "308",
+"continent": "North America",
+"flag": "🇬🇩",
+"iso2": "GD",
+"iso3": "GRD",
+"name": "Grenada",
+"region": "Americas",
+"subregion": "Caribbean"
+},
+"GRL": {
+"ccn3": "304",
+"continent": "North America",
+"flag": "🇬🇱",
+"iso2": "GL",
+"iso3": "GRL",
+"name": "Greenland",
+"region": "Americas",
+"subregion": "North America"
+},
+"GTM": {
+"ccn3": "320",
+"continent": "North America",
+"flag": "🇬🇹",
+"iso2": "GT",
+"iso3": "GTM",
+"name": "Guatemala",
+"region": "Americas",
+"subregion": "Central America"
+},
+"GUF": {
+"ccn3": "254",
+"continent": "South America",
+"flag": "🇬🇫",
+"iso2": "GF",
+"iso3": "GUF",
+"name": "French Guiana",
+"region": "Americas",
+"subregion": "South America"
+},
+"GUM": {
+"ccn3": "316",
+"continent": "Oceania",
+"flag": "🇬🇺",
+"iso2": "GU",
+"iso3": "GUM",
+"name": "Guam",
+"region": "Oceania",
+"subregion": "Micronesia"
+},
+"GUY": {
+"ccn3": "328",
+"continent": "South America",
+"flag": "🇬🇾",
+"iso2": "GY",
+"iso3": "GUY",
+"name": "Guyana",
+"region": "Americas",
+"subregion": "South America"
+},
+"HKG": {
+"ccn3": "344",
+"continent": "Asia",
+"flag": "🇭🇰",
+"iso2": "HK",
+"iso3": "HKG",
+"name": "Hong Kong",
+"region": "Asia",
+"subregion": "Eastern Asia"
+},
+"HND": {
+"ccn3": "340",
+"continent": "North America",
+"flag": "🇭🇳",
+"iso2": "HN",
+"iso3": "HND",
+"name": "Honduras",
+"region": "Americas",
+"subregion": "Central America"
+},
+"HRV": {
+"ccn3": "191",
+"continent": "Europe",
+"flag": "🇭🇷",
+"iso2": "HR",
+"iso3": "HRV",
+"name": "Croatia",
+"region": "Europe",
+"subregion": "Southeast Europe"
+},
+"HTI": {
+"ccn3": "332",
+"continent": "North America",
+"flag": "🇭🇹",
+"iso2": "HT",
+"iso3": "HTI",
+"name": "Haiti",
+"region": "Americas",
+"subregion": "Caribbean"
+},
+"HUN": {
+"ccn3": "348",
+"continent": "Europe",
+"flag": "🇭🇺",
+"iso2": "HU",
+"iso3": "HUN",
+"name": "Hungary",
+"region": "Europe",
+"subregion": "Central Europe"
+},
+"IDN": {
+"ccn3": "360",
+"continent": "Asia",
+"flag": "🇮🇩",
+"iso2": "ID",
+"iso3": "IDN",
+"name": "Indonesia",
+"region": "Asia",
+"subregion": "South-Eastern Asia"
+},
+"IND": {
+"ccn3": "356",
+"continent": "Asia",
+"flag": "🇮🇳",
+"iso2": "IN",
+"iso3": "IND",
+"name": "India",
+"region": "Asia",
+"subregion": "Southern Asia"
+},
+"IRL": {
+"ccn3": "372",
+"continent": "Europe",
+"flag": "🇮🇪",
+"iso2": "IE",
+"iso3": "IRL",
+"name": "Ireland",
+"region": "Europe",
+"subregion": "Northern Europe"
+},
+"IRN": {
+"ccn3": "364",
+"continent": "Asia",
+"flag": "🇮🇷",
+"iso2": "IR",
+"iso3": "IRN",
+"name": "Iran",
+"region": "Asia",
+"subregion": "Southern Asia"
+},
+"IRQ": {
+"ccn3": "368",
+"continent": "Asia",
+"flag": "🇮🇶",
+"iso2": "IQ",
+"iso3": "IRQ",
+"name": "Iraq",
+"region": "Asia",
+"subregion": "Western Asia"
+},
+"ISL": {
+"ccn3": "352",
+"continent": "Europe",
+"flag": "🇮🇸",
+"iso2": "IS",
+"iso3": "ISL",
+"name": "Iceland",
+"region": "Europe",
+"subregion": "Northern Europe"
+},
+"ISR": {
+"ccn3": "376",
+"continent": "Asia",
+"flag": "🇮🇱",
+"iso2": "IL",
+"iso3": "ISR",
+"name": "Israel",
+"region": "Asia",
+"subregion": "Western Asia"
+},
+"ITA": {
+"ccn3": "380",
+"continent": "Europe",
+"flag": "🇮🇹",
+"iso2": "IT",
+"iso3": "ITA",
+"name": "Italy",
+"region": "Europe",
+"subregion": "Southern Europe"
+},
+"JAM": {
+"ccn3": "388",
+"continent": "North America",
+"flag": "🇯🇲",
+"iso2": "JM",
+"iso3": "JAM",
+"name": "Jamaica",
+"region": "Americas",
+"subregion": "Caribbean"
+},
+"JOR": {
+"ccn3": "400",
+"continent": "Asia",
+"flag": "🇯🇴",
+"iso2": "JO",
+"iso3": "JOR",
+"name": "Jordan",
+"region": "Asia",
+"subregion": "Western Asia"
+},
+"JPN": {
+"ccn3": "392",
+"continent": "Asia",
+"flag": "🇯🇵",
+"iso2": "JP",
+"iso3": "JPN",
+"name": "Japan",
+"region": "Asia",
+"subregion": "Eastern Asia"
+},
+"KAZ": {
+"ccn3": "398",
+"continent": "Asia",
+"flag": "🇰🇿",
+"iso2": "KZ",
+"iso3": "KAZ",
+"name": "Kazakhstan",
+"region": "Asia",
+"subregion": "Central Asia"
+},
+"KEN": {
+"ccn3": "404",
+"continent": "Africa",
+"flag": "🇰🇪",
+"iso2": "KE",
+"iso3": "KEN",
+"name": "Kenya",
+"region": "Africa",
+"subregion": "Eastern Africa"
+},
+"KGZ": {
+"ccn3": "417",
+"continent": "Asia",
+"flag": "🇰🇬",
+"iso2": "KG",
+"iso3": "KGZ",
+"name": "Kyrgyzstan",
+"region": "Asia",
+"subregion": "Central Asia"
+},
+"KHM": {
+"ccn3": "116",
+"continent": "Asia",
+"flag": "🇰🇭",
+"iso2": "KH",
+"iso3": "KHM",
+"name": "Cambodia",
+"region": "Asia",
+"subregion": "South-Eastern Asia"
+},
+"KIR": {
+"ccn3": "296",
+"continent": "Oceania",
+"flag": "🇰🇮",
+"iso2": "KI",
+"iso3": "KIR",
+"name": "Kiribati",
+"region": "Oceania",
+"subregion": "Micronesia"
+},
+"KNA": {
+"ccn3": "659",
+"continent": "North America",
+"flag": "🇰🇳",
+"iso2": "KN",
+"iso3": "KNA",
+"name": "Saint Kitts and Nevis",
+"region": "Americas",
+"subregion": "Caribbean"
+},
+"KOR": {
+"ccn3": "410",
+"continent": "Asia",
+"flag": "🇰🇷",
+"iso2": "KR",
+"iso3": "KOR",
+"name": "South Korea",
+"region": "Asia",
+"subregion": "Eastern Asia"
+},
+"KWT": {
+"ccn3": "414",
+"continent": "Asia",
+"flag": "🇰🇼",
+"iso2": "KW",
+"iso3": "KWT",
+"name": "Kuwait",
+"region": "Asia",
+"subregion": "Western Asia"
+},
+"LAO": {
+"ccn3": "418",
+"continent": "Asia",
+"flag": "🇱🇦",
+"iso2": "LA",
+"iso3": "LAO",
+"name": "Laos",
+"region": "Asia",
+"subregion": "South-Eastern Asia"
+},
+"LBN": {
+"ccn3": "422",
+"continent": "Asia",
+"flag": "🇱🇧",
+"iso2": "LB",
+"iso3": "LBN",
+"name": "Lebanon",
+"region": "Asia",
+"subregion": "Western Asia"
+},
+"LBR": {
+"ccn3": "430",
+"continent": "Africa",
+"flag": "🇱🇷",
+"iso2": "LR",
+"iso3": "LBR",
+"name": "Liberia",
+"region": "Africa",
+"subregion": "Western Africa"
+},
+"LBY": {
+"ccn3": "434",
+"continent": "Africa",
+"flag": "🇱🇾",
+"iso2": "LY",
+"iso3": "LBY",
+"name": "Libya",
+"region": "Africa",
+"subregion": "Northern Africa"
+},
+"LCA": {
+"ccn3": "662",
+"continent": "North America",
+"flag": "🇱🇨",
+"iso2": "LC",
+"iso3": "LCA",
+"name": "Saint Lucia",
+"region": "Americas",
+"subregion": "Caribbean"
+},
+"LKA": {
+"ccn3": "144",
+"continent": "Asia",
+"flag": "🇱🇰",
+"iso2": "LK",
+"iso3": "LKA",
+"name": "Sri Lanka",
+"region": "Asia",
+"subregion": "Southern Asia"
+},
+"LSO": {
+"ccn3": "426",
+"continent": "Africa",
+"flag": "🇱🇸",
+"iso2": "LS",
+"iso3": "LSO",
+"name": "Lesotho",
+"region": "Africa",
+"subregion": "Southern Africa"
+},
+"LTU": {
+"ccn3": "440",
+"continent": "Europe",
+"flag": "🇱🇹",
+"iso2": "LT",
+"iso3": "LTU",
+"name": "Lithuania",
+"region": "Europe",
+"subregion": "Northern Europe"
+},
+"LUX": {
+"ccn3": "442",
+"continent": "Europe",
+"flag": "🇱🇺",
+"iso2": "LU",
+"iso3": "LUX",
+"name": "Luxembourg",
+"region": "Europe",
+"subregion": "Western Europe"
+},
+"LVA": {
+"ccn3": "428",
+"continent": "Europe",
+"flag": "🇱🇻",
+"iso2": "LV",
+"iso3": "LVA",
+"name": "Latvia",
+"region": "Europe",
+"subregion": "Northern Europe"
+},
+"MAC": {
+"ccn3": "446",
+"continent": "Asia",
+"flag": "🇲🇴",
+"iso2": "MO",
+"iso3": "MAC",
+"name": "Macau",
+"region": "Asia",
+"subregion": "Eastern Asia"
+},
+"MAR": {
+"ccn3": "504",
+"continent": "Africa",
+"flag": "🇲🇦",
+"iso2": "MA",
+"iso3": "MAR",
+"name": "Morocco",
+"region": "Africa",
+"subregion": "Northern Africa"
+},
+"MDA": {
+"ccn3": "498",
+"continent": "Europe",
+"flag": "🇲🇩",
+"iso2": "MD",
+"iso3": "MDA",
+"name": "Moldova",
+"region": "Europe",
+"subregion": "Eastern Europe"
+},
+"MDG": {
+"ccn3": "450",
+"continent": "Africa",
+"flag": "🇲🇬",
+"iso2": "MG",
+"iso3": "MDG",
+"name": "Madagascar",
+"region": "Africa",
+"subregion": "Eastern Africa"
+},
+"MDV": {
+"ccn3": "462",
+"continent": "Asia",
+"flag": "🇲🇻",
+"iso2": "MV",
+"iso3": "MDV",
+"name": "Maldives",
+"region": "Asia",
+"subregion": "Southern Asia"
+},
+"MEX": {
+"ccn3": "484",
+"continent": "North America",
+"flag": "🇲🇽",
+"iso2": "MX",
+"iso3": "MEX",
+"name": "Mexico",
+"region": "Americas",
+"subregion": "North America"
+},
+"MKD": {
+"ccn3": "807",
+"continent": "Europe",
+"flag": "🇲🇰",
+"iso2": "MK",
+"iso3": "MKD",
+"name": "North Macedonia",
+"region": "Europe",
+"subregion": "Southeast Europe"
+},
+"MLI": {
+"ccn3": "466",
+"continent": "Africa",
+"flag": "🇲🇱",
+"iso2": "ML",
+"iso3": "MLI",
+"name": "Mali",
+"region": "Africa",
+"subregion": "Western Africa"
+},
+"MLT": {
+"ccn3": "470",
+"continent": "Europe",
+"flag": "🇲🇹",
+"iso2": "MT",
+"iso3": "MLT",
+"name": "Malta",
+"region": "Europe",
+"subregion": "Southern Europe"
+},
+"MMR": {
+"ccn3": "104",
+"continent": "Asia",
+"flag": "🇲🇲",
+"iso2": "MM",
+"iso3": "MMR",
+"name": "Myanmar",
+"region": "Asia",
+"subregion": "South-Eastern Asia"
+},
+"MNE": {
+"ccn3": "499",
+"continent": "Europe",
+"flag": "🇲🇪",
+"iso2": "ME",
+"iso3": "MNE",
+"name": "Montenegro",
+"region": "Europe",
+"subregion": "Southeast Europe"
+},
+"MNG": {
+"ccn3": "496",
+"continent": "Asia",
+"flag": "🇲🇳",
+"iso2": "MN",
+"iso3": "MNG",
+"name": "Mongolia",
+"region": "Asia",
+"subregion": "Eastern Asia"
+},
+"MOZ": {
+"ccn3": "508",
+"continent": "Africa",
+"flag": "🇲🇿",
+"iso2": "MZ",
+"iso3": "MOZ",
+"name": "Mozambique",
+"region": "Africa",
+"subregion": "Eastern Africa"
+},
+"MRT": {
+"ccn3": "478",
+"continent": "Africa",
+"flag": "🇲🇷",
+"iso2": "MR",
+"iso3": "MRT",
+"name": "Mauritania",
+"region": "Africa",
+"subregion": "Western Africa"
+},
+"MSR": {
+"ccn3": "500",
+"continent": "North America",
+"flag": "🇲🇸",
+"iso2": "MS",
+"iso3": "MSR",
+"name": "Montserrat",
+"region": "Americas",
+"subregion": "Caribbean"
+},
+"MTQ": {
+"ccn3": "474",
+"continent": "North America",
+"flag": "🇲🇶",
+"iso2": "MQ",
+"iso3": "MTQ",
+"name": "Martinique",
+"region": "Americas",
+"subregion": "Caribbean"
+},
+"MUS": {
+"ccn3": "480",
+"continent": "Africa",
+"flag": "🇲🇺",
+"iso2": "MU",
+"iso3": "MUS",
+"name": "Mauritius",
+"region": "Africa",
+"subregion": "Eastern Africa"
+},
+"MWI": {
+"ccn3": "454",
+"continent": "Africa",
+"flag": "🇲🇼",
+"iso2": "MW",
+"iso3": "MWI",
+"name": "Malawi",
+"region": "Africa",
+"subregion": "Eastern Africa"
+},
+"MYS": {
+"ccn3": "458",
+"continent": "Asia",
+"flag": "🇲🇾",
+"iso2": "MY",
+"iso3": "MYS",
+"name": "Malaysia",
+"region": "Asia",
+"subregion": "South-Eastern Asia"
+},
+"NAM": {
+"ccn3": "516",
+"continent": "Africa",
+"flag": "🇳🇦",
+"iso2": "NA",
+"iso3": "NAM",
+"name": "Namibia",
+"region": "Africa",
+"subregion": "Southern Africa"
+},
+"NCL": {
+"ccn3": "540",
+"continent": "Oceania",
+"flag": "🇳🇨",
+"iso2": "NC",
+"iso3": "NCL",
+"name": "New Caledonia",
+"region": "Oceania",
+"subregion": "Melanesia"
+},
+"NER": {
+"ccn3": "562",
+"continent": "Africa",
+"flag": "🇳🇪",
+"iso2": "NE",
+"iso3": "NER",
+"name": "Niger",
+"region": "Africa",
+"subregion": "Western Africa"
+},
+"NGA": {
+"ccn3": "566",
+"continent": "Africa",
+"flag": "🇳🇬",
+"iso2": "NG",
+"iso3": "NGA",
+"name": "Nigeria",
+"region": "Africa",
+"subregion": "Western Africa"
+},
+"NIC": {
+"ccn3": "558",
+"continent": "North America",
+"flag": "🇳🇮",
+"iso2": "NI",
+"iso3": "NIC",
+"name": "Nicaragua",
+"region": "Americas",
+"subregion": "Central America"
+},
+"NIU": {
+"ccn3": "570",
+"continent": "Oceania",
+"flag": "🇳🇺",
+"iso2": "NU",
+"iso3": "NIU",
+"name": "Niue",
+"region": "Oceania",
+"subregion": "Polynesia"
+},
+"NLD": {
+"ccn3": "528",
+"continent": "Europe",
+"flag": "🇳🇱",
+"iso2": "NL",
+"iso3": "NLD",
+"name": "Netherlands",
+"region": "Europe",
+"subregion": "Western Europe"
+},
+"NOR": {
+"ccn3": "578",
+"continent": "Europe",
+"flag": "🇳🇴",
+"iso2": "NO",
+"iso3": "NOR",
+"name": "Norway",
+"region": "Europe",
+"subregion": "Northern Europe"
+},
+"NPL": {
+"ccn3": "524",
+"continent": "Asia",
+"flag": "🇳🇵",
+"iso2": "NP",
+"iso3": "NPL",
+"name": "Nepal",
+"region": "Asia",
+"subregion": "Southern Asia"
+},
+"NRU": {
+"ccn3": "520",
+"continent": "Oceania",
+"flag": "🇳🇷",
+"iso2": "NR",
+"iso3": "NRU",
+"name": "Nauru",
+"region": "Oceania",
+"subregion": "Micronesia"
+},
+"NZL": {
+"ccn3": "554",
+"continent": "Oceania",
+"flag": "🇳🇿",
+"iso2": "NZ",
+"iso3": "NZL",
+"name": "New Zealand",
+"region": "Oceania",
+"subregion": "Australia and New Zealand"
+},
+"OMN": {
+"ccn3": "512",
+"continent": "Asia",
+"flag": "🇴🇲",
+"iso2": "OM",
+"iso3": "OMN",
+"name": "Oman",
+"region": "Asia",
+"subregion": "Western Asia"
+},
+"PAK": {
+"ccn3": "586",
+"continent": "Asia",
+"flag": "🇵🇰",
+"iso2": "PK",
+"iso3": "PAK",
+"name": "Pakistan",
+"region": "Asia",
+"subregion": "Southern Asia"
+},
+"PAN": {
+"ccn3": "591",
+"continent": "North America",
+"flag": "🇵🇦",
+"iso2": "PA",
+"iso3": "PAN",
+"name": "Panama",
+"region": "Americas",
+"subregion": "Central America"
+},
+"PER": {
+"ccn3": "604",
+"continent": "South America",
+"flag": "🇵🇪",
+"iso2": "PE",
+"iso3": "PER",
+"name": "Peru",
+"region": "Americas",
+"subregion": "South America"
+},
+"PHL": {
+"ccn3": "608",
+"continent": "Asia",
+"flag": "🇵🇭",
+"iso2": "PH",
+"iso3": "PHL",
+"name": "Philippines",
+"region": "Asia",
+"subregion": "South-Eastern Asia"
+},
+"PNG": {
+"ccn3": "598",
+"continent": "Oceania",
+"flag": "🇵🇬",
+"iso2": "PG",
+"iso3": "PNG",
+"name": "Papua New Guinea",
+"region": "Oceania",
+"subregion": "Melanesia"
+},
+"POL": {
+"ccn3": "616",
+"continent": "Europe",
+"flag": "🇵🇱",
+"iso2": "PL",
+"iso3": "POL",
+"name": "Poland",
+"region": "Europe",
+"subregion": "Central Europe"
+},
+"PRI": {
+"ccn3": "630",
+"continent": "North America",
+"flag": "🇵🇷",
+"iso2": "PR",
+"iso3": "PRI",
+"name": "Puerto Rico",
+"region": "Americas",
+"subregion": "Caribbean"
+},
+"PRK": {
+"ccn3": "408",
+"continent": "Asia",
+"flag": "🇰🇵",
+"iso2": "KP",
+"iso3": "PRK",
+"name": "North Korea",
+"region": "Asia",
+"subregion": "Eastern Asia"
+},
+"PRT": {
+"ccn3": "620",
+"continent": "Europe",
+"flag": "🇵🇹",
+"iso2": "PT",
+"iso3": "PRT",
+"name": "Portugal",
+"region": "Europe",
+"subregion": "Southern Europe"
+},
+"PRY": {
+"ccn3": "600",
+"continent": "South America",
+"flag": "🇵🇾",
+"iso2": "PY",
+"iso3": "PRY",
+"name": "Paraguay",
+"region": "Americas",
+"subregion": "South America"
+},
+"PSE": {
+"ccn3": "275",
+"continent": "Asia",
+"flag": "🇵🇸",
+"iso2": "PS",
+"iso3": "PSE",
+"name": "Palestine",
+"region": "Asia",
+"subregion": "Western Asia"
+},
+"PYF": {
+"ccn3": "258",
+"continent": "Oceania",
+"flag": "🇵🇫",
+"iso2": "PF",
+"iso3": "PYF",
+"name": "French Polynesia",
+"region": "Oceania",
+"subregion": "Polynesia"
+},
+"QAT": {
+"ccn3": "634",
+"continent": "Asia",
+"flag": "🇶🇦",
+"iso2": "QA",
+"iso3": "QAT",
+"name": "Qatar",
+"region": "Asia",
+"subregion": "Western Asia"
+},
+"REU": {
+"ccn3": "638",
+"continent": "Africa",
+"flag": "🇷🇪",
+"iso2": "RE",
+"iso3": "REU",
+"name": "Réunion",
+"region": "Africa",
+"subregion": "Eastern Africa"
+},
+"ROU": {
+"ccn3": "642",
+"continent": "Europe",
+"flag": "🇷🇴",
+"iso2": "RO",
+"iso3": "ROU",
+"name": "Romania",
+"region": "Europe",
+"subregion": "Southeast Europe"
+},
+"RUS": {
+"ccn3": "643",
+"continent": "Europe",
+"flag": "🇷🇺",
+"iso2": "RU",
+"iso3": "RUS",
+"name": "Russia",
+"region": "Europe",
+"subregion": "Eastern Europe"
+},
+"RWA": {
+"ccn3": "646",
+"continent": "Africa",
+"flag": "🇷🇼",
+"iso2": "RW",
+"iso3": "RWA",
+"name": "Rwanda",
+"region": "Africa",
+"subregion": "Eastern Africa"
+},
+"SAU": {
+"ccn3": "682",
+"continent": "Asia",
+"flag": "🇸🇦",
+"iso2": "SA",
+"iso3": "SAU",
+"name": "Saudi Arabia",
+"region": "Asia",
+"subregion": "Western Asia"
+},
+"SDN": {
+"ccn3": "729",
+"continent": "Africa",
+"flag": "🇸🇩",
+"iso2": "SD",
+"iso3": "SDN",
+"name": "Sudan",
+"region": "Africa",
+"subregion": "Northern Africa"
+},
+"SEN": {
+"ccn3": "686",
+"continent": "Africa",
+"flag": "🇸🇳",
+"iso2": "SN",
+"iso3": "SEN",
+"name": "Senegal",
+"region": "Africa",
+"subregion": "Western Africa"
+},
+"SGP": {
+"ccn3": "702",
+"continent": "Asia",
+"flag": "🇸🇬",
+"iso2": "SG",
+"iso3": "SGP",
+"name": "Singapore",
+"region": "Asia",
+"subregion": "South-Eastern Asia"
+},
+"SHN": {
+"ccn3": "654",
+"continent": "Africa",
+"flag": "🇸🇭",
+"iso2": "SH",
+"iso3": "SHN",
+"name": "Saint Helena, Ascension and Tristan da Cunha",
+"region": "Africa",
+"subregion": "Western Africa"
+},
+"SLB": {
+"ccn3": "090",
+"continent": "Oceania",
+"flag": "🇸🇧",
+"iso2": "SB",
+"iso3": "SLB",
+"name": "Solomon Islands",
+"region": "Oceania",
+"subregion": "Melanesia"
+},
+"SLE": {
+"ccn3": "694",
+"continent": "Africa",
+"flag": "🇸🇱",
+"iso2": "SL",
+"iso3": "SLE",
+"name": "Sierra Leone",
+"region": "Africa",
+"subregion": "Western Africa"
+},
+"SLV": {
+"ccn3": "222",
+"continent": "North America",
+"flag": "🇸🇻",
+"iso2": "SV",
+"iso3": "SLV",
+"name": "El Salvador",
+"region": "Americas",
+"subregion": "Central America"
+},
+"SOM": {
+"ccn3": "706",
+"continent": "Africa",
+"flag": "🇸🇴",
+"iso2": "SO",
+"iso3": "SOM",
+"name": "Somalia",
+"region": "Africa",
+"subregion": "Eastern Africa"
+},
+"SPM": {
+"ccn3": "666",
+"continent": "North America",
+"flag": "🇵🇲",
+"iso2": "PM",
+"iso3": "SPM",
+"name": "Saint Pierre and Miquelon",
+"region": "Americas",
+"subregion": "North America"
+},
+"SRB": {
+"ccn3": "688",
+"continent": "Europe",
+"flag": "🇷🇸",
+"iso2": "RS",
+"iso3": "SRB",
+"name": "Serbia",
+"region": "Europe",
+"subregion": "Southeast Europe"
+},
+"SSD": {
+"ccn3": "728",
+"continent": "Africa",
+"flag": "🇸🇸",
+"iso2": "SS",
+"iso3": "SSD",
+"name": "South Sudan",
+"region": "Africa",
+"subregion": "Middle Africa"
+},
+"STP": {
+"ccn3": "678",
+"continent": "Africa",
+"flag": "🇸🇹",
+"iso2": "ST",
+"iso3": "STP",
+"name": "São Tomé and Príncipe",
+"region": "Africa",
+"subregion": "Middle Africa"
+},
+"SUR": {
+"ccn3": "740",
+"continent": "South America",
+"flag": "🇸🇷",
+"iso2": "SR",
+"iso3": "SUR",
+"name": "Suriname",
+"region": "Americas",
+"subregion": "South America"
+},
+"SVK": {
+"ccn3": "703",
+"continent": "Europe",
+"flag": "🇸🇰",
+"iso2": "SK",
+"iso3": "SVK",
+"name": "Slovakia",
+"region": "Europe",
+"subregion": "Central Europe"
+},
+"SVN": {
+"ccn3": "705",
+"continent": "Europe",
+"flag": "🇸🇮",
+"iso2": "SI",
+"iso3": "SVN",
+"name": "Slovenia",
+"region": "Europe",
+"subregion": "Central Europe"
+},
+"SWE": {
+"ccn3": "752",
+"continent": "Europe",
+"flag": "🇸🇪",
+"iso2": "SE",
+"iso3": "SWE",
+"name": "Sweden",
+"region": "Europe",
+"subregion": "Northern Europe"
+},
+"SWZ": {
+"ccn3": "748",
+"continent": "Africa",
+"flag": "🇸🇿",
+"iso2": "SZ",
+"iso3": "SWZ",
+"name": "Eswatini",
+"region": "Africa",
+"subregion": "Southern Africa"
+},
+"SYC": {
+"ccn3": "690",
+"continent": "Africa",
+"flag": "🇸🇨",
+"iso2": "SC",
+"iso3": "SYC",
+"name": "Seychelles",
+"region": "Africa",
+"subregion": "Eastern Africa"
+},
+"SYR": {
+"ccn3": "760",
+"continent": "Asia",
+"flag": "🇸🇾",
+"iso2": "SY",
+"iso3": "SYR",
+"name": "Syria",
+"region": "Asia",
+"subregion": "Western Asia"
+},
+"TCA": {
+"ccn3": "796",
+"continent": "North America",
+"flag": "🇹🇨",
+"iso2": "TC",
+"iso3": "TCA",
+"name": "Turks and Caicos Islands",
+"region": "Americas",
+"subregion": "Caribbean"
+},
+"TCD": {
+"ccn3": "148",
+"continent": "Africa",
+"flag": "🇹🇩",
+"iso2": "TD",
+"iso3": "TCD",
+"name": "Chad",
+"region": "Africa",
+"subregion": "Middle Africa"
+},
+"TGO": {
+"ccn3": "768",
+"continent": "Africa",
+"flag": "🇹🇬",
+"iso2": "TG",
+"iso3": "TGO",
+"name": "Togo",
+"region": "Africa",
+"subregion": "Western Africa"
+},
+"THA": {
+"ccn3": "764",
+"continent": "Asia",
+"flag": "🇹🇭",
+"iso2": "TH",
+"iso3": "THA",
+"name": "Thailand",
+"region": "Asia",
+"subregion": "South-Eastern Asia"
+},
+"TJK": {
+"ccn3": "762",
+"continent": "Asia",
+"flag": "🇹🇯",
+"iso2": "TJ",
+"iso3": "TJK",
+"name": "Tajikistan",
+"region": "Asia",
+"subregion": "Central Asia"
+},
+"TKM": {
+"ccn3": "795",
+"continent": "Asia",
+"flag": "🇹🇲",
+"iso2": "TM",
+"iso3": "TKM",
+"name": "Turkmenistan",
+"region": "Asia",
+"subregion": "Central Asia"
+},
+"TLS": {
+"ccn3": "626",
+"continent": "Asia",
+"flag": "🇹🇱",
+"iso2": "TL",
+"iso3": "TLS",
+"name": "Timor-Leste",
+"region": "Asia",
+"subregion": "South-Eastern Asia"
+},
+"TON": {
+"ccn3": "776",
+"continent": "Oceania",
+"flag": "🇹🇴",
+"iso2": "TO",
+"iso3": "TON",
+"name": "Tonga",
+"region": "Oceania",
+"subregion": "Polynesia"
+},
+"TTO": {
+"ccn3": "780",
+"continent": "North America",
+"flag": "🇹🇹",
+"iso2": "TT",
+"iso3": "TTO",
+"name": "Trinidad and Tobago",
+"region": "Americas",
+"subregion": "Caribbean"
+},
+"TUN": {
+"ccn3": "788",
+"continent": "Africa",
+"flag": "🇹🇳",
+"iso2": "TN",
+"iso3": "TUN",
+"name": "Tunisia",
+"region": "Africa",
+"subregion": "Northern Africa"
+},
+"TUR": {
+"ccn3": "792",
+"continent": "Asia",
+"flag": "🇹🇷",
+"iso2": "TR",
+"iso3": "TUR",
+"name": "Türkiye",
+"region": "Asia",
+"subregion": "Western Asia"
+},
+"TWN": {
+"ccn3": "158",
+"continent": "Asia",
+"flag": "🇹🇼",
+"iso2": "TW",
+"iso3": "TWN",
+"name": "Taiwan",
+"region": "Asia",
+"subregion": "Eastern Asia"
+},
+"TZA": {
+"ccn3": "834",
+"continent": "Africa",
+"flag": "🇹🇿",
+"iso2": "TZ",
+"iso3": "TZA",
+"name": "Tanzania",
+"region": "Africa",
+"subregion": "Eastern Africa"
+},
+"UGA": {
+"ccn3": "800",
+"continent": "Africa",
+"flag": "🇺🇬",
+"iso2": "UG",
+"iso3": "UGA",
+"name": "Uganda",
+"region": "Africa",
+"subregion": "Eastern Africa"
+},
+"UKR": {
+"ccn3": "804",
+"continent": "Europe",
+"flag": "🇺🇦",
+"iso2": "UA",
+"iso3": "UKR",
+"name": "Ukraine",
+"region": "Europe",
+"subregion": "Eastern Europe"
+},
+"URY": {
+"ccn3": "858",
+"continent": "South America",
+"flag": "🇺🇾",
+"iso2": "UY",
+"iso3": "URY",
+"name": "Uruguay",
+"region": "Americas",
+"subregion": "South America"
+},
+"USA": {
+"ccn3": "840",
+"continent": "North America",
+"flag": "🇺🇸",
+"iso2": "US",
+"iso3": "USA",
+"name": "United States",
+"region": "Americas",
+"subregion": "North America"
+},
+"UZB": {
+"ccn3": "860",
+"continent": "Asia",
+"flag": "🇺🇿",
+"iso2": "UZ",
+"iso3": "UZB",
+"name": "Uzbekistan",
+"region": "Asia",
+"subregion": "Central Asia"
+},
+"VCT": {
+"ccn3": "670",
+"continent": "North America",
+"flag": "🇻🇨",
+"iso2": "VC",
+"iso3": "VCT",
+"name": "Saint Vincent and the Grenadines",
+"region": "Americas",
+"subregion": "Caribbean"
+},
+"VEN": {
+"ccn3": "862",
+"continent": "South America",
+"flag": "🇻🇪",
+"iso2": "VE",
+"iso3": "VEN",
+"name": "Venezuela",
+"region": "Americas",
+"subregion": "South America"
+},
+"VGB": {
+"ccn3": "092",
+"continent": "North America",
+"flag": "🇻🇬",
+"iso2": "VG",
+"iso3": "VGB",
+"name": "British Virgin Islands",
+"region": "Americas",
+"subregion": "Caribbean"
+},
+"VIR": {
+"ccn3": "850",
+"continent": "North America",
+"flag": "🇻🇮",
+"iso2": "VI",
+"iso3": "VIR",
+"name": "United States Virgin Islands",
+"region": "Americas",
+"subregion": "Caribbean"
+},
+"VNM": {
+"ccn3": "704",
+"continent": "Asia",
+"flag": "🇻🇳",
+"iso2": "VN",
+"iso3": "VNM",
+"name": "Vietnam",
+"region": "Asia",
+"subregion": "South-Eastern Asia"
+},
+"VUT": {
+"ccn3": "548",
+"continent": "Oceania",
+"flag": "🇻🇺",
+"iso2": "VU",
+"iso3": "VUT",
+"name": "Vanuatu",
+"region": "Oceania",
+"subregion": "Melanesia"
+},
+"WSM": {
+"ccn3": "882",
+"continent": "Oceania",
+"flag": "🇼🇸",
+"iso2": "WS",
+"iso3": "WSM",
+"name": "Samoa",
+"region": "Oceania",
+"subregion": "Polynesia"
+},
+"XKX": {
+"ccn3": null,
+"continent": "Europe",
+"flag": null,
+"iso2": null,
+"iso3": "XKX",
+"name": "Kosovo",
+"region": "Europe",
+"subregion": null
+},
+"YEM": {
+"ccn3": "887",
+"continent": "Asia",
+"flag": "🇾🇪",
+"iso2": "YE",
+"iso3": "YEM",
+"name": "Yemen",
+"region": "Asia",
+"subregion": "Western Asia"
+},
+"ZAF": {
+"ccn3": "710",
+"continent": "Africa",
+"flag": "🇿🇦",
+"iso2": "ZA",
+"iso3": "ZAF",
+"name": "South Africa",
+"region": "Africa",
+"subregion": "Southern Africa"
+},
+"ZMB": {
+"ccn3": "894",
+"continent": "Africa",
+"flag": "🇿🇲",
+"iso2": "ZM",
+"iso3": "ZMB",
+"name": "Zambia",
+"region": "Africa",
+"subregion": "Eastern Africa"
+},
+"ZWE": {
+"ccn3": "716",
+"continent": "Africa",
+"flag": "🇿🇼",
+"iso2": "ZW",
+"iso3": "ZWE",
+"name": "Zimbabwe",
+"region": "Africa",
+"subregion": "Eastern Africa"
+}
+}

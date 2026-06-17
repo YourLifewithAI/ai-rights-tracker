@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "ai-rights-tracker",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "5179", "--directory", "C:/Users/blues/projects/ai-rights-tracker/public"],
+      "port": 5179
+    }
+  ]
+}

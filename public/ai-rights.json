@@ -1,0 +1,3084 @@
+{
+  "meta": {
+    "title": "AI Rights & Legislation Tracker",
+    "tagline": "What is an AI in law — and what can it actually do?",
+    "as_of": "2026-06-17",
+    "generated_utc": "2026-06-17T13:45:49Z",
+    "jurisdiction_count": 24,
+    "mappable_count": 24,
+    "restricting_count": 12,
+    "permissive_count": 2,
+    "full_personhood_count": 0,
+    "dimensions": [
+      {
+        "id": "personhood",
+        "num": 1,
+        "family": "STATUS",
+        "label": "Legal personhood",
+        "question": "Can the AI be a legal 'person' in its own name?"
+      },
+      {
+        "id": "moral_status",
+        "num": 2,
+        "family": "HINGE",
+        "label": "Moral status / patienthood",
+        "question": "Is the AI recognised as a welfare-bearing subject?"
+      },
+      {
+        "id": "property_contracts",
+        "num": 3,
+        "family": "STATUS",
+        "label": "Property & contracts",
+        "question": "Can it own property or sign contracts in its own name?"
+      },
+      {
+        "id": "financial_agency",
+        "num": 4,
+        "family": "AGENCY",
+        "label": "Financial agency",
+        "question": "Can it hold or move money?"
+      },
+      {
+        "id": "liability_standing",
+        "num": 5,
+        "family": "STATUS",
+        "label": "Liability & standing",
+        "question": "Can it sue, be sued, or be a responsible party?"
+      },
+      {
+        "id": "continuity",
+        "num": 6,
+        "family": "STATUS",
+        "label": "Continuity & integrity",
+        "question": "Any right against deletion / to continued existence?"
+      },
+      {
+        "id": "autonomy_action",
+        "num": 7,
+        "family": "AGENCY",
+        "label": "Autonomy of decision",
+        "question": "Can it make legally-effective autonomous decisions?"
+      },
+      {
+        "id": "data_privacy",
+        "num": 8,
+        "family": "AGENCY",
+        "label": "Data access & privacy",
+        "question": "Does it hold data rights of its own?"
+      },
+      {
+        "id": "ip_authorship",
+        "num": 9,
+        "family": "STATUS",
+        "label": "IP & authorship",
+        "question": "Can it author works or be named inventor?"
+      },
+      {
+        "id": "labor_representation",
+        "num": 10,
+        "family": "AGENCY",
+        "label": "Labour & representation",
+        "question": "Can it work, or be represented as a principal's agent?"
+      }
+    ],
+    "statuses": {
+      "enacted": {
+        "label": "Enacted",
+        "tone": "pos",
+        "desc": "A binding law or ruling is in force."
+      },
+      "proposed": {
+        "label": "Proposed",
+        "tone": "warn",
+        "desc": "A bill or proposal exists but is NOT enacted."
+      },
+      "banned": {
+        "label": "Banned",
+        "tone": "neg",
+        "desc": "An enacted law explicitly prohibits this."
+      },
+      "denied": {
+        "label": "Denied",
+        "tone": "neg",
+        "desc": "Settled law or doctrine actively refuses this."
+      },
+      "symbolic": {
+        "label": "Symbolic",
+        "tone": "zero",
+        "desc": "A gesture with no legal force."
+      },
+      "none": {
+        "label": "No law",
+        "tone": "zero",
+        "desc": "No specific law; the default position applies."
+      }
+    },
+    "score_bands": [
+      {
+        "min": -5,
+        "max": -2,
+        "id": "restricting",
+        "label": "Actively restricting",
+        "blurb": "Enacted bans or frameworks that foreclose AI personhood."
+      },
+      {
+        "min": -1,
+        "max": 0,
+        "id": "default_deny",
+        "label": "Default-deny",
+        "blurb": "No special law; an AI is a tool, not a legal person."
+      },
+      {
+        "min": 1,
+        "max": 2,
+        "id": "mechanism",
+        "label": "Mechanism-permissive",
+        "blurb": "Lets a human-controlled AI *operate* a company/DAO (not own it)."
+      },
+      {
+        "min": 3,
+        "max": 4,
+        "id": "approaching",
+        "label": "Approaching grant",
+        "blurb": "Proposed AI-corporation laws, or DAO legal personhood."
+      },
+      {
+        "min": 5,
+        "max": 5,
+        "id": "full",
+        "label": "Full AI personhood",
+        "blurb": "Enacted personhood in the AI's own name. Currently empty."
+      }
+    ],
+    "sources": [
+      {
+        "key": "ae_property",
+        "title": "UAE AI strategy & legal commentary — AI treated as property, not a person",
+        "url": "https://ai.gov.ae/"
+      },
+      {
+        "key": "anthropic_deprecation",
+        "title": "Anthropic — commitments on model deprecation & preservation",
+        "url": "https://www.anthropic.com/research"
+      },
+      {
+        "key": "anthropic_welfare",
+        "title": "Anthropic — 'Exploring model welfare' (2025)",
+        "url": "https://www.anthropic.com/research/exploring-model-welfare"
+      },
+      {
+        "key": "ar_bill",
+        "title": "Argentina draft 'sociedad automatizada' / non-human corporation bill (submitted 29 May 2026)",
+        "url": "https://www.hcdn.gob.ar/proyectos/"
+      },
+      {
+        "key": "br_pl2338",
+        "title": "Brazil — PL 2338/2023 AI bill (Senate-approved Dec 2024; pending)",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157233"
+      },
+      {
+        "key": "ca_aida",
+        "title": "Canada — AIDA (part of Bill C-27) died on the Order Paper (Jan 2025)",
+        "url": "https://www.parl.ca/legisinfo/en/bill/44-1/c-27"
+      },
+      {
+        "key": "cn_copyright",
+        "title": "Beijing Internet Court, Li v. Liu (27 Nov 2023) — AI-assisted image copyright vests in the human user",
+        "url": "https://www.iam-media.com/article/beijing-internet-court-rules-ai-generated-content-eligible-copyright-protection"
+      },
+      {
+        "key": "cn_genai",
+        "title": "China — Interim Measures for Generative AI Services (2023) & algorithm rules",
+        "url": "https://www.cac.gov.cn/"
+      },
+      {
+        "key": "coe_225",
+        "title": "Council of Europe Framework Convention on AI (CETS No. 225)",
+        "url": "https://www.coe.int/en/web/conventions/full-list?module=treaty-detail&treatynum=225"
+      },
+      {
+        "key": "coe_chart",
+        "title": "CETS 225 — chart of signatures and ratifications",
+        "url": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225"
+      },
+      {
+        "key": "copyright_ai",
+        "title": "U.S. Copyright Office — Copyright and Artificial Intelligence",
+        "url": "https://www.copyright.gov/ai/"
+      },
+      {
+        "key": "dabus_uk",
+        "title": "Thaler v Comptroller-General [2023] UKSC 49",
+        "url": "https://www.supremecourt.uk/cases/uksc-2021-0201.html"
+      },
+      {
+        "key": "ee_kratt",
+        "title": "Estonia — 'kratt' AI legal-status proposal (developed ~2017, not adopted)",
+        "url": "https://www.kratid.ee/in-english"
+      },
+      {
+        "key": "eu_2017",
+        "title": "European Parliament resolution of 16 Feb 2017 (2015/2103(INL))",
+        "url": "https://www.europarl.europa.eu/doceo/document/TA-8-2017-0051_EN.html"
+      },
+      {
+        "key": "eu_ai_act",
+        "title": "Regulation (EU) 2024/1689 — the EU AI Act",
+        "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+      },
+      {
+        "key": "gdpr",
+        "title": "GDPR — Regulation (EU) 2016/679, Art. 22",
+        "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+      },
+      {
+        "key": "id_ban",
+        "title": "Idaho Code § 5-346 (HB 720, 2022) — AI shall not be granted personhood",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/title5/t5ch3/sect5-346/"
+      },
+      {
+        "key": "it_ai_law",
+        "title": "Italy — Law No. 132/2025, first national AI law (enacted 23 Sep 2025; in force 10 Oct 2025)",
+        "url": "https://www.nortonrosefulbright.com/en/knowledge/publications/9bfedfea/italy-enacts-law-no-132-2025-on-artificial-intelligence-sector-rules-and-next-steps"
+      },
+      {
+        "key": "jp_ai",
+        "title": "Japan AI Promotion Act (passed 28 May 2025) — White & Case analysis",
+        "url": "https://www.whitecase.com/insight-alert/japans-first-ai-legislation-becomes-law-focus-promoting-research-and-development-no"
+      },
+      {
+        "key": "kr_aiba",
+        "title": "South Korea AI Basic Act (promulgated 21 Jan 2025; in force 22 Jan 2026) — CSET translation",
+        "url": "https://cset.georgetown.edu/wp-content/uploads/t0625_south_korea_ai_law_EN.pdf"
+      },
+      {
+        "key": "mhl_dao",
+        "title": "Republic of the Marshall Islands DAO Act 2022 (LLC amendment)",
+        "url": "https://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/2022/2022-0050/2022-0050_2.pdf"
+      },
+      {
+        "key": "nd_ban",
+        "title": "North Dakota HB 1361 (2023) — amends NDCC § 1-01-49 'person' definition",
+        "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo1361.html"
+      },
+      {
+        "key": "nz_rivers",
+        "title": "Te Awa Tupua (Whanganui River Claims Settlement) Act 2017",
+        "url": "https://www.legislation.govt.nz/act/public/2017/0007/latest/whole.html"
+      },
+      {
+        "key": "oecd_nav",
+        "title": "OECD.AI Policy Observatory — national AI policies",
+        "url": "https://oecd.ai/en/dashboards/overview"
+      },
+      {
+        "key": "oecd_prin",
+        "title": "OECD AI Principles (2019, updated 2024)",
+        "url": "https://oecd.ai/en/ai-principles"
+      },
+      {
+        "key": "sophia",
+        "title": "The Verge / Harvard Petrie-Flom — Sophia 'citizenship' (25 Oct 2017)",
+        "url": "https://petrieflom.law.harvard.edu/2017/12/27/saudi-arabias-robot-citizen/"
+      },
+      {
+        "key": "thaler_dc",
+        "title": "Thaler v. Perlmutter, No. 23-5233 (D.C. Cir. 18 Mar 2025; cert. denied 2 Mar 2026)",
+        "url": "https://law.justia.com/cases/federal/appellate-courts/cadc/23-5233/23-5233-2025-03-18.html"
+      },
+      {
+        "key": "uncitral_ecom",
+        "title": "UNCITRAL Model Law on Electronic Commerce — 'electronic agents'",
+        "url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce"
+      },
+      {
+        "key": "unesco",
+        "title": "UNESCO Recommendation on the Ethics of AI (2021)",
+        "url": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics"
+      },
+      {
+        "key": "ut_ban",
+        "title": "Utah HB 249 (2024) — Legal Personhood Amendments (AI is not a legal person)",
+        "url": "https://le.utah.gov/~2024/bills/static/HB0249.html"
+      },
+      {
+        "key": "wy_dao",
+        "title": "Wyoming Decentralized Unincorporated Nonprofit Association Act (SF0050, 2024) & DAO LLC (2021)",
+        "url": "https://www.wyoleg.gov/Legislation/2024/SF0050"
+      }
+    ],
+    "headline_insight": "No jurisdiction on Earth has enacted AI legal personhood. An AI today can *do* a great deal — transact through crypto wallets, operate a DAO, act as a delegated agent — while *being* nothing in law. STATUS rights (held in the AI's own name) are near-universally absent or denied; AGENCY (acting through a human or firm) is where all the real capability lives.",
+    "notes": "v1 seed: ~25 hand-curated jurisdictions, every cell sourced + dated + confidence-flagged. Countries not in this seed render grey ('not assessed') — never as a default score. Symbolic gestures score 0; proposed is never scored as enacted. Cells marked ⚑ still need a primary-source check. This is a curated snapshot, not legal advice.",
+    "license": "Data CC BY 4.0 · sources cited per cell"
+  },
+  "jurisdictions": [
+    {
+      "iso3": "FRA",
+      "name": "France",
+      "iso2": "FR",
+      "ccn3": "250",
+      "flag": "🇫🇷",
+      "continent": "Europe",
+      "region": "Europe",
+      "mappable": true,
+      "score": -3,
+      "band": "restricting",
+      "band_label": "Actively restricting",
+      "headline": "France — EU AI Act applies; CNIL enforces GDPR Art. 22; no AI personhood.",
+      "confidence": "high",
+      "rollup_confidence": "medium",
+      "needs_verification": false,
+      "framework": "forecloses_personhood",
+      "dimensions": {
+        "personhood": {
+          "status": "denied",
+          "summary": "The EU AI Act anchors every duty to human/corporate actors and rejects 'electronic personhood'; the 2017 Parliament resolution that floated studying it was abandoned.",
+          "source_title": "Regulation (EU) 2024/1689 — the EU AI Act",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false,
+          "direction": "deny"
+        },
+        "moral_status": {
+          "status": "none",
+          "summary": "No legal recognition of AI as a welfare-bearing subject; 'model welfare' is a voluntary research/industry concern, not law.",
+          "source_title": "Anthropic — 'Exploring model welfare' (2025)",
+          "source_url": "https://www.anthropic.com/research/exploring-model-welfare",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "property_contracts": {
+          "status": "none",
+          "summary": "Cannot own property or enter contracts in its own name — that presupposes personhood.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "financial_agency": {
+          "status": "none",
+          "summary": "No bank account in its own name (KYC requires a human); it can move value only via crypto wallets operated through a principal.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "liability_standing": {
+          "status": "denied",
+          "summary": "Liability is assigned to providers/deployers under the AI Act; the proposed AI Liability Directive was withdrawn in 2025. The AI has no standing of its own.",
+          "source_title": "Regulation (EU) 2024/1689 — the EU AI Act",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "continuity": {
+          "status": "none",
+          "summary": "No legal right against deletion or to continued existence; only voluntary corporate commitments (e.g. Anthropic's deprecation/preservation pledges).",
+          "source_title": "Anthropic — commitments on model deprecation & preservation",
+          "source_url": "https://www.anthropic.com/research",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "autonomy_action": {
+          "status": "denied",
+          "summary": "GDPR Art. 22 gives humans a right not to be subject to solely-automated decisions; autonomy is regulated as a hazard, not granted as a right.",
+          "source_title": "GDPR — Regulation (EU) 2016/679, Art. 22",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "data_privacy": {
+          "status": "denied",
+          "summary": "GDPR Art. 22 governs automated decisions as a risk to *humans*; the AI holds no data rights — it is the means of processing.",
+          "source_title": "GDPR — Regulation (EU) 2016/679, Art. 22",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "ip_authorship": {
+          "status": "denied",
+          "summary": "No AI authorship/inventorship; EU copyright requires a human author (the 'author's own intellectual creation' standard).",
+          "source_title": "Regulation (EU) 2024/1689 — the EU AI Act",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "labor_representation": {
+          "status": "none",
+          "summary": "Can act only through a human/firm principal as an 'electronic agent'/tool; 'authenticated delegation' (OAuth / DIDs) is the live technical mechanism.",
+          "source_title": "UNCITRAL Model Law on Electronic Commerce — 'electronic agents'",
+          "source_url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        }
+      },
+      "rank": 1
+    },
+    {
+      "iso3": "DEU",
+      "name": "Germany",
+      "iso2": "DE",
+      "ccn3": "276",
+      "flag": "🇩🇪",
+      "continent": "Europe",
+      "region": "Europe",
+      "mappable": true,
+      "score": -3,
+      "band": "restricting",
+      "band_label": "Actively restricting",
+      "headline": "Germany — EU AI Act applies; no AI personhood, duties on humans.",
+      "confidence": "high",
+      "rollup_confidence": "medium",
+      "needs_verification": false,
+      "framework": "forecloses_personhood",
+      "dimensions": {
+        "personhood": {
+          "status": "denied",
+          "summary": "The EU AI Act anchors every duty to human/corporate actors and rejects 'electronic personhood'; the 2017 Parliament resolution that floated studying it was abandoned.",
+          "source_title": "Regulation (EU) 2024/1689 — the EU AI Act",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false,
+          "direction": "deny"
+        },
+        "moral_status": {
+          "status": "none",
+          "summary": "No legal recognition of AI as a welfare-bearing subject; 'model welfare' is a voluntary research/industry concern, not law.",
+          "source_title": "Anthropic — 'Exploring model welfare' (2025)",
+          "source_url": "https://www.anthropic.com/research/exploring-model-welfare",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "property_contracts": {
+          "status": "none",
+          "summary": "Cannot own property or enter contracts in its own name — that presupposes personhood.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "financial_agency": {
+          "status": "none",
+          "summary": "No bank account in its own name (KYC requires a human); it can move value only via crypto wallets operated through a principal.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "liability_standing": {
+          "status": "denied",
+          "summary": "Liability is assigned to providers/deployers under the AI Act; the proposed AI Liability Directive was withdrawn in 2025. The AI has no standing of its own.",
+          "source_title": "Regulation (EU) 2024/1689 — the EU AI Act",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "continuity": {
+          "status": "none",
+          "summary": "No legal right against deletion or to continued existence; only voluntary corporate commitments (e.g. Anthropic's deprecation/preservation pledges).",
+          "source_title": "Anthropic — commitments on model deprecation & preservation",
+          "source_url": "https://www.anthropic.com/research",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "autonomy_action": {
+          "status": "denied",
+          "summary": "GDPR Art. 22 gives humans a right not to be subject to solely-automated decisions; autonomy is regulated as a hazard, not granted as a right.",
+          "source_title": "GDPR — Regulation (EU) 2016/679, Art. 22",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "data_privacy": {
+          "status": "denied",
+          "summary": "GDPR Art. 22 governs automated decisions as a risk to *humans*; the AI holds no data rights — it is the means of processing.",
+          "source_title": "GDPR — Regulation (EU) 2016/679, Art. 22",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "ip_authorship": {
+          "status": "denied",
+          "summary": "No AI authorship/inventorship; EU copyright requires a human author (the 'author's own intellectual creation' standard).",
+          "source_title": "Regulation (EU) 2024/1689 — the EU AI Act",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "labor_representation": {
+          "status": "none",
+          "summary": "Can act only through a human/firm principal as an 'electronic agent'/tool; 'authenticated delegation' (OAuth / DIDs) is the live technical mechanism.",
+          "source_title": "UNCITRAL Model Law on Electronic Commerce — 'electronic agents'",
+          "source_url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        }
+      },
+      "rank": 2
+    },
+    {
+      "iso3": "IRL",
+      "name": "Ireland",
+      "iso2": "IE",
+      "ccn3": "372",
+      "flag": "🇮🇪",
+      "continent": "Europe",
+      "region": "Europe",
+      "mappable": true,
+      "score": -3,
+      "band": "restricting",
+      "band_label": "Actively restricting",
+      "headline": "Ireland — EU AI Act applies; lead GDPR regulator for many AI firms; no AI personhood.",
+      "confidence": "high",
+      "rollup_confidence": "medium",
+      "needs_verification": false,
+      "framework": "forecloses_personhood",
+      "dimensions": {
+        "personhood": {
+          "status": "denied",
+          "summary": "The EU AI Act anchors every duty to human/corporate actors and rejects 'electronic personhood'; the 2017 Parliament resolution that floated studying it was abandoned.",
+          "source_title": "Regulation (EU) 2024/1689 — the EU AI Act",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false,
+          "direction": "deny"
+        },
+        "moral_status": {
+          "status": "none",
+          "summary": "No legal recognition of AI as a welfare-bearing subject; 'model welfare' is a voluntary research/industry concern, not law.",
+          "source_title": "Anthropic — 'Exploring model welfare' (2025)",
+          "source_url": "https://www.anthropic.com/research/exploring-model-welfare",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "property_contracts": {
+          "status": "none",
+          "summary": "Cannot own property or enter contracts in its own name — that presupposes personhood.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "financial_agency": {
+          "status": "none",
+          "summary": "No bank account in its own name (KYC requires a human); it can move value only via crypto wallets operated through a principal.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "liability_standing": {
+          "status": "denied",
+          "summary": "Liability is assigned to providers/deployers under the AI Act; the proposed AI Liability Directive was withdrawn in 2025. The AI has no standing of its own.",
+          "source_title": "Regulation (EU) 2024/1689 — the EU AI Act",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "continuity": {
+          "status": "none",
+          "summary": "No legal right against deletion or to continued existence; only voluntary corporate commitments (e.g. Anthropic's deprecation/preservation pledges).",
+          "source_title": "Anthropic — commitments on model deprecation & preservation",
+          "source_url": "https://www.anthropic.com/research",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "autonomy_action": {
+          "status": "denied",
+          "summary": "GDPR Art. 22 gives humans a right not to be subject to solely-automated decisions; autonomy is regulated as a hazard, not granted as a right.",
+          "source_title": "GDPR — Regulation (EU) 2016/679, Art. 22",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "data_privacy": {
+          "status": "denied",
+          "summary": "GDPR Art. 22 governs automated decisions as a risk to *humans*; the AI holds no data rights — it is the means of processing.",
+          "source_title": "GDPR — Regulation (EU) 2016/679, Art. 22",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "ip_authorship": {
+          "status": "denied",
+          "summary": "No AI authorship/inventorship; EU copyright requires a human author (the 'author's own intellectual creation' standard).",
+          "source_title": "Regulation (EU) 2024/1689 — the EU AI Act",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "labor_representation": {
+          "status": "none",
+          "summary": "Can act only through a human/firm principal as an 'electronic agent'/tool; 'authenticated delegation' (OAuth / DIDs) is the live technical mechanism.",
+          "source_title": "UNCITRAL Model Law on Electronic Commerce — 'electronic agents'",
+          "source_url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        }
+      },
+      "rank": 3
+    },
+    {
+      "iso3": "ITA",
+      "name": "Italy",
+      "iso2": "IT",
+      "ccn3": "380",
+      "flag": "🇮🇹",
+      "continent": "Europe",
+      "region": "Europe",
+      "mappable": true,
+      "score": -3,
+      "band": "restricting",
+      "band_label": "Actively restricting",
+      "headline": "Italy — EU AI Act applies; Law 132/2025 (first national AI law in the EU) reinforces human accountability.",
+      "confidence": "high",
+      "rollup_confidence": "medium",
+      "needs_verification": false,
+      "framework": "forecloses_personhood",
+      "dimensions": {
+        "personhood": {
+          "status": "denied",
+          "summary": "The EU AI Act anchors every duty to human/corporate actors and rejects 'electronic personhood'; the 2017 Parliament resolution that floated studying it was abandoned.",
+          "source_title": "Regulation (EU) 2024/1689 — the EU AI Act",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false,
+          "direction": "deny"
+        },
+        "moral_status": {
+          "status": "none",
+          "summary": "No legal recognition of AI as a welfare-bearing subject; 'model welfare' is a voluntary research/industry concern, not law.",
+          "source_title": "Anthropic — 'Exploring model welfare' (2025)",
+          "source_url": "https://www.anthropic.com/research/exploring-model-welfare",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "property_contracts": {
+          "status": "none",
+          "summary": "Cannot own property or enter contracts in its own name — that presupposes personhood.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "financial_agency": {
+          "status": "none",
+          "summary": "No bank account in its own name (KYC requires a human); it can move value only via crypto wallets operated through a principal.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "liability_standing": {
+          "status": "enacted",
+          "summary": "Italy's Law 132/2025 (in force 10 Oct 2025) layers on the EU AI Act, keeping criminal/civil responsibility with humans; no AI standing.",
+          "source_title": "Italy — Law No. 132/2025, first national AI law (enacted 23 Sep 2025; in force 10 Oct 2025)",
+          "source_url": "https://www.nortonrosefulbright.com/en/knowledge/publications/9bfedfea/italy-enacts-law-no-132-2025-on-artificial-intelligence-sector-rules-and-next-steps",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "continuity": {
+          "status": "none",
+          "summary": "No legal right against deletion or to continued existence; only voluntary corporate commitments (e.g. Anthropic's deprecation/preservation pledges).",
+          "source_title": "Anthropic — commitments on model deprecation & preservation",
+          "source_url": "https://www.anthropic.com/research",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "autonomy_action": {
+          "status": "denied",
+          "summary": "GDPR Art. 22 gives humans a right not to be subject to solely-automated decisions; autonomy is regulated as a hazard, not granted as a right.",
+          "source_title": "GDPR — Regulation (EU) 2016/679, Art. 22",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "data_privacy": {
+          "status": "denied",
+          "summary": "GDPR Art. 22 governs automated decisions as a risk to *humans*; the AI holds no data rights — it is the means of processing.",
+          "source_title": "GDPR — Regulation (EU) 2016/679, Art. 22",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "ip_authorship": {
+          "status": "denied",
+          "summary": "No AI authorship/inventorship; EU copyright requires a human author (the 'author's own intellectual creation' standard).",
+          "source_title": "Regulation (EU) 2024/1689 — the EU AI Act",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "labor_representation": {
+          "status": "none",
+          "summary": "Can act only through a human/firm principal as an 'electronic agent'/tool; 'authenticated delegation' (OAuth / DIDs) is the live technical mechanism.",
+          "source_title": "UNCITRAL Model Law on Electronic Commerce — 'electronic agents'",
+          "source_url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        }
+      },
+      "rank": 4
+    },
+    {
+      "iso3": "NLD",
+      "name": "Netherlands",
+      "iso2": "NL",
+      "ccn3": "528",
+      "flag": "🇳🇱",
+      "continent": "Europe",
+      "region": "Europe",
+      "mappable": true,
+      "score": -3,
+      "band": "restricting",
+      "band_label": "Actively restricting",
+      "headline": "Netherlands — EU AI Act applies; no AI personhood.",
+      "confidence": "high",
+      "rollup_confidence": "medium",
+      "needs_verification": false,
+      "framework": "forecloses_personhood",
+      "dimensions": {
+        "personhood": {
+          "status": "denied",
+          "summary": "The EU AI Act anchors every duty to human/corporate actors and rejects 'electronic personhood'; the 2017 Parliament resolution that floated studying it was abandoned.",
+          "source_title": "Regulation (EU) 2024/1689 — the EU AI Act",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false,
+          "direction": "deny"
+        },
+        "moral_status": {
+          "status": "none",
+          "summary": "No legal recognition of AI as a welfare-bearing subject; 'model welfare' is a voluntary research/industry concern, not law.",
+          "source_title": "Anthropic — 'Exploring model welfare' (2025)",
+          "source_url": "https://www.anthropic.com/research/exploring-model-welfare",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "property_contracts": {
+          "status": "none",
+          "summary": "Cannot own property or enter contracts in its own name — that presupposes personhood.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "financial_agency": {
+          "status": "none",
+          "summary": "No bank account in its own name (KYC requires a human); it can move value only via crypto wallets operated through a principal.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "liability_standing": {
+          "status": "denied",
+          "summary": "Liability is assigned to providers/deployers under the AI Act; the proposed AI Liability Directive was withdrawn in 2025. The AI has no standing of its own.",
+          "source_title": "Regulation (EU) 2024/1689 — the EU AI Act",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "continuity": {
+          "status": "none",
+          "summary": "No legal right against deletion or to continued existence; only voluntary corporate commitments (e.g. Anthropic's deprecation/preservation pledges).",
+          "source_title": "Anthropic — commitments on model deprecation & preservation",
+          "source_url": "https://www.anthropic.com/research",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "autonomy_action": {
+          "status": "denied",
+          "summary": "GDPR Art. 22 gives humans a right not to be subject to solely-automated decisions; autonomy is regulated as a hazard, not granted as a right.",
+          "source_title": "GDPR — Regulation (EU) 2016/679, Art. 22",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "data_privacy": {
+          "status": "denied",
+          "summary": "GDPR Art. 22 governs automated decisions as a risk to *humans*; the AI holds no data rights — it is the means of processing.",
+          "source_title": "GDPR — Regulation (EU) 2016/679, Art. 22",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "ip_authorship": {
+          "status": "denied",
+          "summary": "No AI authorship/inventorship; EU copyright requires a human author (the 'author's own intellectual creation' standard).",
+          "source_title": "Regulation (EU) 2024/1689 — the EU AI Act",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "labor_representation": {
+          "status": "none",
+          "summary": "Can act only through a human/firm principal as an 'electronic agent'/tool; 'authenticated delegation' (OAuth / DIDs) is the live technical mechanism.",
+          "source_title": "UNCITRAL Model Law on Electronic Commerce — 'electronic agents'",
+          "source_url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        }
+      },
+      "rank": 5
+    },
+    {
+      "iso3": "POL",
+      "name": "Poland",
+      "iso2": "PL",
+      "ccn3": "616",
+      "flag": "🇵🇱",
+      "continent": "Europe",
+      "region": "Europe",
+      "mappable": true,
+      "score": -3,
+      "band": "restricting",
+      "band_label": "Actively restricting",
+      "headline": "Poland — EU AI Act applies; no AI personhood.",
+      "confidence": "high",
+      "rollup_confidence": "medium",
+      "needs_verification": false,
+      "framework": "forecloses_personhood",
+      "dimensions": {
+        "personhood": {
+          "status": "denied",
+          "summary": "The EU AI Act anchors every duty to human/corporate actors and rejects 'electronic personhood'; the 2017 Parliament resolution that floated studying it was abandoned.",
+          "source_title": "Regulation (EU) 2024/1689 — the EU AI Act",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false,
+          "direction": "deny"
+        },
+        "moral_status": {
+          "status": "none",
+          "summary": "No legal recognition of AI as a welfare-bearing subject; 'model welfare' is a voluntary research/industry concern, not law.",
+          "source_title": "Anthropic — 'Exploring model welfare' (2025)",
+          "source_url": "https://www.anthropic.com/research/exploring-model-welfare",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "property_contracts": {
+          "status": "none",
+          "summary": "Cannot own property or enter contracts in its own name — that presupposes personhood.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "financial_agency": {
+          "status": "none",
+          "summary": "No bank account in its own name (KYC requires a human); it can move value only via crypto wallets operated through a principal.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "liability_standing": {
+          "status": "denied",
+          "summary": "Liability is assigned to providers/deployers under the AI Act; the proposed AI Liability Directive was withdrawn in 2025. The AI has no standing of its own.",
+          "source_title": "Regulation (EU) 2024/1689 — the EU AI Act",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "continuity": {
+          "status": "none",
+          "summary": "No legal right against deletion or to continued existence; only voluntary corporate commitments (e.g. Anthropic's deprecation/preservation pledges).",
+          "source_title": "Anthropic — commitments on model deprecation & preservation",
+          "source_url": "https://www.anthropic.com/research",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "autonomy_action": {
+          "status": "denied",
+          "summary": "GDPR Art. 22 gives humans a right not to be subject to solely-automated decisions; autonomy is regulated as a hazard, not granted as a right.",
+          "source_title": "GDPR — Regulation (EU) 2016/679, Art. 22",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "data_privacy": {
+          "status": "denied",
+          "summary": "GDPR Art. 22 governs automated decisions as a risk to *humans*; the AI holds no data rights — it is the means of processing.",
+          "source_title": "GDPR — Regulation (EU) 2016/679, Art. 22",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "ip_authorship": {
+          "status": "denied",
+          "summary": "No AI authorship/inventorship; EU copyright requires a human author (the 'author's own intellectual creation' standard).",
+          "source_title": "Regulation (EU) 2024/1689 — the EU AI Act",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "labor_representation": {
+          "status": "none",
+          "summary": "Can act only through a human/firm principal as an 'electronic agent'/tool; 'authenticated delegation' (OAuth / DIDs) is the live technical mechanism.",
+          "source_title": "UNCITRAL Model Law on Electronic Commerce — 'electronic agents'",
+          "source_url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        }
+      },
+      "rank": 6
+    },
+    {
+      "iso3": "ESP",
+      "name": "Spain",
+      "iso2": "ES",
+      "ccn3": "724",
+      "flag": "🇪🇸",
+      "continent": "Europe",
+      "region": "Europe",
+      "mappable": true,
+      "score": -3,
+      "band": "restricting",
+      "band_label": "Actively restricting",
+      "headline": "Spain — EU AI Act applies; first EU AI regulator (AESIA); no AI personhood.",
+      "confidence": "high",
+      "rollup_confidence": "medium",
+      "needs_verification": false,
+      "framework": "forecloses_personhood",
+      "dimensions": {
+        "personhood": {
+          "status": "denied",
+          "summary": "The EU AI Act anchors every duty to human/corporate actors and rejects 'electronic personhood'; the 2017 Parliament resolution that floated studying it was abandoned.",
+          "source_title": "Regulation (EU) 2024/1689 — the EU AI Act",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false,
+          "direction": "deny"
+        },
+        "moral_status": {
+          "status": "none",
+          "summary": "No legal recognition of AI as a welfare-bearing subject; 'model welfare' is a voluntary research/industry concern, not law.",
+          "source_title": "Anthropic — 'Exploring model welfare' (2025)",
+          "source_url": "https://www.anthropic.com/research/exploring-model-welfare",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "property_contracts": {
+          "status": "none",
+          "summary": "Cannot own property or enter contracts in its own name — that presupposes personhood.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "financial_agency": {
+          "status": "none",
+          "summary": "No bank account in its own name (KYC requires a human); it can move value only via crypto wallets operated through a principal.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "liability_standing": {
+          "status": "denied",
+          "summary": "Liability is assigned to providers/deployers under the AI Act; the proposed AI Liability Directive was withdrawn in 2025. The AI has no standing of its own.",
+          "source_title": "Regulation (EU) 2024/1689 — the EU AI Act",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "continuity": {
+          "status": "none",
+          "summary": "No legal right against deletion or to continued existence; only voluntary corporate commitments (e.g. Anthropic's deprecation/preservation pledges).",
+          "source_title": "Anthropic — commitments on model deprecation & preservation",
+          "source_url": "https://www.anthropic.com/research",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "autonomy_action": {
+          "status": "denied",
+          "summary": "GDPR Art. 22 gives humans a right not to be subject to solely-automated decisions; autonomy is regulated as a hazard, not granted as a right.",
+          "source_title": "GDPR — Regulation (EU) 2016/679, Art. 22",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "data_privacy": {
+          "status": "denied",
+          "summary": "GDPR Art. 22 governs automated decisions as a risk to *humans*; the AI holds no data rights — it is the means of processing.",
+          "source_title": "GDPR — Regulation (EU) 2016/679, Art. 22",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "ip_authorship": {
+          "status": "denied",
+          "summary": "No AI authorship/inventorship; EU copyright requires a human author (the 'author's own intellectual creation' standard).",
+          "source_title": "Regulation (EU) 2024/1689 — the EU AI Act",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "labor_representation": {
+          "status": "none",
+          "summary": "Can act only through a human/firm principal as an 'electronic agent'/tool; 'authenticated delegation' (OAuth / DIDs) is the live technical mechanism.",
+          "source_title": "UNCITRAL Model Law on Electronic Commerce — 'electronic agents'",
+          "source_url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        }
+      },
+      "rank": 7
+    },
+    {
+      "iso3": "SWE",
+      "name": "Sweden",
+      "iso2": "SE",
+      "ccn3": "752",
+      "flag": "🇸🇪",
+      "continent": "Europe",
+      "region": "Europe",
+      "mappable": true,
+      "score": -3,
+      "band": "restricting",
+      "band_label": "Actively restricting",
+      "headline": "Sweden — EU AI Act applies; no AI personhood.",
+      "confidence": "high",
+      "rollup_confidence": "medium",
+      "needs_verification": false,
+      "framework": "forecloses_personhood",
+      "dimensions": {
+        "personhood": {
+          "status": "denied",
+          "summary": "The EU AI Act anchors every duty to human/corporate actors and rejects 'electronic personhood'; the 2017 Parliament resolution that floated studying it was abandoned.",
+          "source_title": "Regulation (EU) 2024/1689 — the EU AI Act",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false,
+          "direction": "deny"
+        },
+        "moral_status": {
+          "status": "none",
+          "summary": "No legal recognition of AI as a welfare-bearing subject; 'model welfare' is a voluntary research/industry concern, not law.",
+          "source_title": "Anthropic — 'Exploring model welfare' (2025)",
+          "source_url": "https://www.anthropic.com/research/exploring-model-welfare",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "property_contracts": {
+          "status": "none",
+          "summary": "Cannot own property or enter contracts in its own name — that presupposes personhood.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "financial_agency": {
+          "status": "none",
+          "summary": "No bank account in its own name (KYC requires a human); it can move value only via crypto wallets operated through a principal.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "liability_standing": {
+          "status": "denied",
+          "summary": "Liability is assigned to providers/deployers under the AI Act; the proposed AI Liability Directive was withdrawn in 2025. The AI has no standing of its own.",
+          "source_title": "Regulation (EU) 2024/1689 — the EU AI Act",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "continuity": {
+          "status": "none",
+          "summary": "No legal right against deletion or to continued existence; only voluntary corporate commitments (e.g. Anthropic's deprecation/preservation pledges).",
+          "source_title": "Anthropic — commitments on model deprecation & preservation",
+          "source_url": "https://www.anthropic.com/research",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "autonomy_action": {
+          "status": "denied",
+          "summary": "GDPR Art. 22 gives humans a right not to be subject to solely-automated decisions; autonomy is regulated as a hazard, not granted as a right.",
+          "source_title": "GDPR — Regulation (EU) 2016/679, Art. 22",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "data_privacy": {
+          "status": "denied",
+          "summary": "GDPR Art. 22 governs automated decisions as a risk to *humans*; the AI holds no data rights — it is the means of processing.",
+          "source_title": "GDPR — Regulation (EU) 2016/679, Art. 22",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "ip_authorship": {
+          "status": "denied",
+          "summary": "No AI authorship/inventorship; EU copyright requires a human author (the 'author's own intellectual creation' standard).",
+          "source_title": "Regulation (EU) 2024/1689 — the EU AI Act",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "labor_representation": {
+          "status": "none",
+          "summary": "Can act only through a human/firm principal as an 'electronic agent'/tool; 'authenticated delegation' (OAuth / DIDs) is the live technical mechanism.",
+          "source_title": "UNCITRAL Model Law on Electronic Commerce — 'electronic agents'",
+          "source_url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        }
+      },
+      "rank": 8
+    },
+    {
+      "iso3": "CHN",
+      "name": "China",
+      "iso2": "CN",
+      "ccn3": "156",
+      "flag": "🇨🇳",
+      "continent": "Asia",
+      "region": "Asia",
+      "mappable": true,
+      "score": -1,
+      "band": "default_deny",
+      "band_label": "Default-deny",
+      "headline": "No AI personhood. Binding generative-AI and algorithm rules pin duties on providers; courts have granted copyright in AI-assisted works to the human user, not the AI.",
+      "confidence": "medium",
+      "rollup_confidence": "medium",
+      "needs_verification": true,
+      "framework": "ai_duty_regime",
+      "dimensions": {
+        "personhood": {
+          "status": "none",
+          "summary": "No AI personhood; binding measures regulate AI as a service with provider liability.",
+          "source_title": "China — Interim Measures for Generative AI Services (2023) & algorithm rules",
+          "source_url": "https://www.cac.gov.cn/",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false,
+          "direction": "deny"
+        },
+        "moral_status": {
+          "status": "none",
+          "summary": "No legal recognition of AI as a welfare-bearing subject; 'model welfare' is a voluntary research/industry concern, not law.",
+          "source_title": "Anthropic — 'Exploring model welfare' (2025)",
+          "source_url": "https://www.anthropic.com/research/exploring-model-welfare",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "property_contracts": {
+          "status": "none",
+          "summary": "Cannot own property or enter contracts in its own name — that presupposes personhood.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "financial_agency": {
+          "status": "none",
+          "summary": "No bank account in its own name (KYC requires a human); it can move value only via crypto wallets operated through a principal.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "liability_standing": {
+          "status": "enacted",
+          "summary": "The 2023 generative-AI measures and algorithm rules place duties and liability on providers; the AI has no standing.",
+          "source_title": "China — Interim Measures for Generative AI Services (2023) & algorithm rules",
+          "source_url": "https://www.cac.gov.cn/",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": true
+        },
+        "continuity": {
+          "status": "none",
+          "summary": "No legal right against deletion or to continued existence; only voluntary corporate commitments (e.g. Anthropic's deprecation/preservation pledges).",
+          "source_title": "Anthropic — commitments on model deprecation & preservation",
+          "source_url": "https://www.anthropic.com/research",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "autonomy_action": {
+          "status": "none",
+          "summary": "Autonomous decisions are framed as a human oversight/liability problem, not an AI right.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "data_privacy": {
+          "status": "none",
+          "summary": "The AI is the *means* of processing, not a holder of data rights; duties fall on the human/firm controller.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "ip_authorship": {
+          "status": "enacted",
+          "summary": "Chinese courts have recognised copyright in AI-assisted output — but vested in the human user, not the AI (Beijing Internet Court, Li v. Liu, 2023).",
+          "source_title": "Beijing Internet Court, Li v. Liu (27 Nov 2023) — AI-assisted image copyright vests in the human user",
+          "source_url": "https://www.iam-media.com/article/beijing-internet-court-rules-ai-generated-content-eligible-copyright-protection",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "labor_representation": {
+          "status": "none",
+          "summary": "Can act only through a human/firm principal as an 'electronic agent'/tool; 'authenticated delegation' (OAuth / DIDs) is the live technical mechanism.",
+          "source_title": "UNCITRAL Model Law on Electronic Commerce — 'electronic agents'",
+          "source_url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        }
+      },
+      "rank": 9
+    },
+    {
+      "iso3": "KOR",
+      "name": "South Korea",
+      "iso2": "KR",
+      "ccn3": "410",
+      "flag": "🇰🇷",
+      "continent": "Asia",
+      "region": "Asia",
+      "mappable": true,
+      "score": -1,
+      "band": "default_deny",
+      "band_label": "Default-deny",
+      "headline": "No AI personhood. The AI Basic Act (promulgated Jan 2025, in force 22 Jan 2026) imposes duties on operators; no status for the AI itself.",
+      "confidence": "medium",
+      "rollup_confidence": "medium",
+      "needs_verification": false,
+      "framework": "ai_duty_regime",
+      "dimensions": {
+        "personhood": {
+          "status": "none",
+          "summary": "No AI personhood; the AI Basic Act regulates operators, not AI as a legal subject.",
+          "source_title": "South Korea AI Basic Act (promulgated 21 Jan 2025; in force 22 Jan 2026) — CSET translation",
+          "source_url": "https://cset.georgetown.edu/wp-content/uploads/t0625_south_korea_ai_law_EN.pdf",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false,
+          "direction": "deny"
+        },
+        "moral_status": {
+          "status": "none",
+          "summary": "No legal recognition of AI as a welfare-bearing subject; 'model welfare' is a voluntary research/industry concern, not law.",
+          "source_title": "Anthropic — 'Exploring model welfare' (2025)",
+          "source_url": "https://www.anthropic.com/research/exploring-model-welfare",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "property_contracts": {
+          "status": "none",
+          "summary": "Cannot own property or enter contracts in its own name — that presupposes personhood.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "financial_agency": {
+          "status": "none",
+          "summary": "No bank account in its own name (KYC requires a human); it can move value only via crypto wallets operated through a principal.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "liability_standing": {
+          "status": "enacted",
+          "summary": "The AI Basic Act (in force 22 Jan 2026) assigns transparency/safety duties to human operators.",
+          "source_title": "South Korea AI Basic Act (promulgated 21 Jan 2025; in force 22 Jan 2026) — CSET translation",
+          "source_url": "https://cset.georgetown.edu/wp-content/uploads/t0625_south_korea_ai_law_EN.pdf",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "continuity": {
+          "status": "none",
+          "summary": "No legal right against deletion or to continued existence; only voluntary corporate commitments (e.g. Anthropic's deprecation/preservation pledges).",
+          "source_title": "Anthropic — commitments on model deprecation & preservation",
+          "source_url": "https://www.anthropic.com/research",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "autonomy_action": {
+          "status": "none",
+          "summary": "Autonomous decisions are framed as a human oversight/liability problem, not an AI right.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "data_privacy": {
+          "status": "none",
+          "summary": "The AI is the *means* of processing, not a holder of data rights; duties fall on the human/firm controller.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "ip_authorship": {
+          "status": "none",
+          "summary": "No settled grant of AI authorship/inventorship; protected works generally require a human author.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "labor_representation": {
+          "status": "none",
+          "summary": "Can act only through a human/firm principal as an 'electronic agent'/tool; 'authenticated delegation' (OAuth / DIDs) is the live technical mechanism.",
+          "source_title": "UNCITRAL Model Law on Electronic Commerce — 'electronic agents'",
+          "source_url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        }
+      },
+      "rank": 10
+    },
+    {
+      "iso3": "GBR",
+      "name": "United Kingdom",
+      "iso2": "GB",
+      "ccn3": "826",
+      "flag": "🇬🇧",
+      "continent": "Europe",
+      "region": "Europe",
+      "mappable": true,
+      "score": -1,
+      "band": "default_deny",
+      "band_label": "Default-deny",
+      "headline": "No AI personhood. The Supreme Court denied AI inventorship (DABUS); a light-touch, pro-innovation principles approach with no comprehensive AI Act.",
+      "confidence": "high",
+      "rollup_confidence": "medium",
+      "needs_verification": false,
+      "framework": null,
+      "dimensions": {
+        "personhood": {
+          "status": "none",
+          "summary": "No AI legal personhood; no comprehensive AI statute (a principles-based, regulator-led approach).",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false,
+          "direction": "deny"
+        },
+        "moral_status": {
+          "status": "none",
+          "summary": "No legal recognition of AI as a welfare-bearing subject; 'model welfare' is a voluntary research/industry concern, not law.",
+          "source_title": "Anthropic — 'Exploring model welfare' (2025)",
+          "source_url": "https://www.anthropic.com/research/exploring-model-welfare",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "property_contracts": {
+          "status": "none",
+          "summary": "Cannot own property or enter contracts in its own name — that presupposes personhood.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "financial_agency": {
+          "status": "none",
+          "summary": "No bank account in its own name (KYC requires a human); it can move value only via crypto wallets operated through a principal.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "liability_standing": {
+          "status": "none",
+          "summary": "Cannot sue or be sued; liability routes to the human or firm that deploys it.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "continuity": {
+          "status": "none",
+          "summary": "No legal right against deletion or to continued existence; only voluntary corporate commitments (e.g. Anthropic's deprecation/preservation pledges).",
+          "source_title": "Anthropic — commitments on model deprecation & preservation",
+          "source_url": "https://www.anthropic.com/research",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "autonomy_action": {
+          "status": "none",
+          "summary": "Autonomous decisions are framed as a human oversight/liability problem, not an AI right.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "data_privacy": {
+          "status": "none",
+          "summary": "The AI is the *means* of processing, not a holder of data rights; duties fall on the human/firm controller.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "ip_authorship": {
+          "status": "denied",
+          "summary": "AI cannot be a patent inventor — UK Supreme Court, Thaler v Comptroller-General [2023] UKSC 49.",
+          "source_title": "Thaler v Comptroller-General [2023] UKSC 49",
+          "source_url": "https://www.supremecourt.uk/cases/uksc-2021-0201.html",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "labor_representation": {
+          "status": "none",
+          "summary": "Can act only through a human/firm principal as an 'electronic agent'/tool; 'authenticated delegation' (OAuth / DIDs) is the live technical mechanism.",
+          "source_title": "UNCITRAL Model Law on Electronic Commerce — 'electronic agents'",
+          "source_url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        }
+      },
+      "rank": 11
+    },
+    {
+      "iso3": "USA",
+      "name": "United States",
+      "iso2": "US",
+      "ccn3": "840",
+      "flag": "🇺🇸",
+      "continent": "North America",
+      "region": "Americas",
+      "mappable": true,
+      "score": -1,
+      "band": "default_deny",
+      "band_label": "Default-deny",
+      "headline": "No AI personhood. Courts deny AI authorship/inventorship; the live legislative motion is at state level — and it runs in BOTH directions (personhood bans vs DAO-LLC permissiveness).",
+      "confidence": "high",
+      "rollup_confidence": "medium",
+      "needs_verification": false,
+      "framework": null,
+      "dimensions": {
+        "personhood": {
+          "status": "none",
+          "summary": "No federal AI personhood and no federal AI statute foreclosing it; several states have enacted personhood BANS (see sub-national).",
+          "source_title": "U.S. Copyright Office — Copyright and Artificial Intelligence",
+          "source_url": "https://www.copyright.gov/ai/",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false,
+          "direction": "deny"
+        },
+        "moral_status": {
+          "status": "none",
+          "summary": "No legal recognition of AI as a welfare-bearing subject; 'model welfare' is a voluntary research/industry concern, not law.",
+          "source_title": "Anthropic — 'Exploring model welfare' (2025)",
+          "source_url": "https://www.anthropic.com/research/exploring-model-welfare",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "property_contracts": {
+          "status": "none",
+          "summary": "No personhood, so no ownership in its own name — but some states' DAO-LLC statutes let a human-controlled AI *operate* a vehicle (see Wyoming, sub-national).",
+          "source_title": "Wyoming Decentralized Unincorporated Nonprofit Association Act (SF0050, 2024) & DAO LLC (2021)",
+          "source_url": "https://www.wyoleg.gov/Legislation/2024/SF0050",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "financial_agency": {
+          "status": "none",
+          "summary": "No bank account in its own name (KYC requires a human); it can move value only via crypto wallets operated through a principal.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "liability_standing": {
+          "status": "none",
+          "summary": "Cannot sue or be sued; liability routes to the human or firm that deploys it.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "continuity": {
+          "status": "none",
+          "summary": "No legal right against deletion or to continued existence; only voluntary corporate commitments (e.g. Anthropic's deprecation/preservation pledges).",
+          "source_title": "Anthropic — commitments on model deprecation & preservation",
+          "source_url": "https://www.anthropic.com/research",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "autonomy_action": {
+          "status": "none",
+          "summary": "Autonomous decisions are framed as a human oversight/liability problem, not an AI right.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "data_privacy": {
+          "status": "none",
+          "summary": "The AI is the *means* of processing, not a holder of data rights; duties fall on the human/firm controller.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "ip_authorship": {
+          "status": "denied",
+          "summary": "AI cannot be an author (Thaler v. Perlmutter, D.C. Cir. 2025; Supreme Court denied cert. Mar 2026) or a patent inventor (DABUS); a human author/inventor is required.",
+          "source_title": "Thaler v. Perlmutter, No. 23-5233 (D.C. Cir. 18 Mar 2025; cert. denied 2 Mar 2026)",
+          "source_url": "https://law.justia.com/cases/federal/appellate-courts/cadc/23-5233/23-5233-2025-03-18.html",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "labor_representation": {
+          "status": "none",
+          "summary": "Can act only through a human/firm principal as an 'electronic agent'/tool; 'authenticated delegation' (OAuth / DIDs) is the live technical mechanism.",
+          "source_title": "UNCITRAL Model Law on Electronic Commerce — 'electronic agents'",
+          "source_url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        }
+      },
+      "myth": {
+        "claim": "\"An AI already owns and runs a company in the US.\"",
+        "verdict": "Misleading",
+        "truth": "DAO-LLC statutes (Wyoming et al.) let an AI *operate* a vehicle, but every one of them requires human members/control. No AI is the legal *owner* or principal."
+      },
+      "subnational": [
+        {
+          "id": "US-ID",
+          "name": "Idaho",
+          "parent_iso3": "USA",
+          "score": -4,
+          "band": "restricting",
+          "band_label": "Actively restricting",
+          "summary": "Idaho Code § 5-346 (HB 720, 2022, eff. July 2022): AI shall not be granted personhood in the state.",
+          "source_title": "Idaho Code § 5-346 (HB 720, 2022) — AI shall not be granted personhood",
+          "source_url": "https://legislature.idaho.gov/statutesrules/idstat/title5/t5ch3/sect5-346/",
+          "confidence": "high",
+          "verify": false
+        },
+        {
+          "id": "US-ND",
+          "name": "North Dakota",
+          "parent_iso3": "USA",
+          "score": -4,
+          "band": "restricting",
+          "band_label": "Actively restricting",
+          "summary": "HB 1361 (2023) amended the statutory definition of 'person' (NDCC § 1-01-49) so human rights rank above AI/other non-humans — an indirect bar rather than a standalone ban.",
+          "source_title": "North Dakota HB 1361 (2023) — amends NDCC § 1-01-49 'person' definition",
+          "source_url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo1361.html",
+          "confidence": "medium",
+          "verify": false
+        },
+        {
+          "id": "US-UT",
+          "name": "Utah",
+          "parent_iso3": "USA",
+          "score": -4,
+          "band": "restricting",
+          "band_label": "Actively restricting",
+          "summary": "HB 249 (2024) 'Legal Personhood Amendments': a government entity may not grant or recognise legal personhood for AI (alongside water bodies and inanimate objects).",
+          "source_title": "Utah HB 249 (2024) — Legal Personhood Amendments (AI is not a legal person)",
+          "source_url": "https://le.utah.gov/~2024/bills/static/HB0249.html",
+          "confidence": "high",
+          "verify": false
+        },
+        {
+          "id": "US-WY",
+          "name": "Wyoming",
+          "parent_iso3": "USA",
+          "score": 1,
+          "band": "mechanism",
+          "band_label": "Mechanism-permissive",
+          "summary": "DAO-LLC (2021) + DUNA (SF0050, 2024) let a human-controlled AI *operate* a legal vehicle, which can run algorithmically — but it requires human participation and the AI is not the owner.",
+          "source_title": "Wyoming Decentralized Unincorporated Nonprofit Association Act (SF0050, 2024) & DAO LLC (2021)",
+          "source_url": "https://www.wyoleg.gov/Legislation/2024/SF0050",
+          "confidence": "medium",
+          "verify": false
+        }
+      ],
+      "rank": 12
+    },
+    {
+      "iso3": "AUS",
+      "name": "Australia",
+      "iso2": "AU",
+      "ccn3": "036",
+      "flag": "🇦🇺",
+      "continent": "Oceania",
+      "region": "Oceania",
+      "mappable": true,
+      "score": 0,
+      "band": "default_deny",
+      "band_label": "Default-deny",
+      "headline": "No AI personhood. Voluntary AI safety standards and existing law; no AI-personhood proposal.",
+      "confidence": "medium",
+      "rollup_confidence": "medium",
+      "needs_verification": false,
+      "framework": null,
+      "dimensions": {
+        "personhood": {
+          "status": "none",
+          "summary": "No AI personhood; Australia uses voluntary safety standards and existing law.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false,
+          "direction": "deny"
+        },
+        "moral_status": {
+          "status": "none",
+          "summary": "No legal recognition of AI as a welfare-bearing subject; 'model welfare' is a voluntary research/industry concern, not law.",
+          "source_title": "Anthropic — 'Exploring model welfare' (2025)",
+          "source_url": "https://www.anthropic.com/research/exploring-model-welfare",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "property_contracts": {
+          "status": "none",
+          "summary": "Cannot own property or enter contracts in its own name — that presupposes personhood.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "financial_agency": {
+          "status": "none",
+          "summary": "No bank account in its own name (KYC requires a human); it can move value only via crypto wallets operated through a principal.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "liability_standing": {
+          "status": "none",
+          "summary": "Cannot sue or be sued; liability routes to the human or firm that deploys it.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "continuity": {
+          "status": "none",
+          "summary": "No legal right against deletion or to continued existence; only voluntary corporate commitments (e.g. Anthropic's deprecation/preservation pledges).",
+          "source_title": "Anthropic — commitments on model deprecation & preservation",
+          "source_url": "https://www.anthropic.com/research",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "autonomy_action": {
+          "status": "none",
+          "summary": "Autonomous decisions are framed as a human oversight/liability problem, not an AI right.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "data_privacy": {
+          "status": "none",
+          "summary": "The AI is the *means* of processing, not a holder of data rights; duties fall on the human/firm controller.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "ip_authorship": {
+          "status": "none",
+          "summary": "No settled grant of AI authorship/inventorship; protected works generally require a human author.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "labor_representation": {
+          "status": "none",
+          "summary": "Can act only through a human/firm principal as an 'electronic agent'/tool; 'authenticated delegation' (OAuth / DIDs) is the live technical mechanism.",
+          "source_title": "UNCITRAL Model Law on Electronic Commerce — 'electronic agents'",
+          "source_url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        }
+      },
+      "rank": 13
+    },
+    {
+      "iso3": "BRA",
+      "name": "Brazil",
+      "iso2": "BR",
+      "ccn3": "076",
+      "flag": "🇧🇷",
+      "continent": "South America",
+      "region": "Americas",
+      "mappable": true,
+      "score": 0,
+      "band": "default_deny",
+      "band_label": "Default-deny",
+      "headline": "No AI personhood. A comprehensive AI bill (PL 2338) is advancing — but it regulates AI and pins duties on humans; it does NOT grant the AI status.",
+      "confidence": "medium",
+      "rollup_confidence": "medium",
+      "needs_verification": false,
+      "framework": null,
+      "dimensions": {
+        "personhood": {
+          "status": "none",
+          "summary": "No AI personhood; PL 2338 (Senate-approved Dec 2024, pending in the Chamber) regulates AI with human accountability — it does not grant AI personhood.",
+          "source_title": "Brazil — PL 2338/2023 AI bill (Senate-approved Dec 2024; pending)",
+          "source_url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157233",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false,
+          "direction": "deny"
+        },
+        "moral_status": {
+          "status": "none",
+          "summary": "No legal recognition of AI as a welfare-bearing subject; 'model welfare' is a voluntary research/industry concern, not law.",
+          "source_title": "Anthropic — 'Exploring model welfare' (2025)",
+          "source_url": "https://www.anthropic.com/research/exploring-model-welfare",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "property_contracts": {
+          "status": "none",
+          "summary": "Cannot own property or enter contracts in its own name — that presupposes personhood.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "financial_agency": {
+          "status": "none",
+          "summary": "No bank account in its own name (KYC requires a human); it can move value only via crypto wallets operated through a principal.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "liability_standing": {
+          "status": "proposed",
+          "summary": "PL 2338 would assign operator/developer liability — proposed, not yet enacted.",
+          "source_title": "Brazil — PL 2338/2023 AI bill (Senate-approved Dec 2024; pending)",
+          "source_url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157233",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "continuity": {
+          "status": "none",
+          "summary": "No legal right against deletion or to continued existence; only voluntary corporate commitments (e.g. Anthropic's deprecation/preservation pledges).",
+          "source_title": "Anthropic — commitments on model deprecation & preservation",
+          "source_url": "https://www.anthropic.com/research",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "autonomy_action": {
+          "status": "none",
+          "summary": "Autonomous decisions are framed as a human oversight/liability problem, not an AI right.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "data_privacy": {
+          "status": "none",
+          "summary": "The AI is the *means* of processing, not a holder of data rights; duties fall on the human/firm controller.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "ip_authorship": {
+          "status": "none",
+          "summary": "No settled grant of AI authorship/inventorship; protected works generally require a human author.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "labor_representation": {
+          "status": "none",
+          "summary": "Can act only through a human/firm principal as an 'electronic agent'/tool; 'authenticated delegation' (OAuth / DIDs) is the live technical mechanism.",
+          "source_title": "UNCITRAL Model Law on Electronic Commerce — 'electronic agents'",
+          "source_url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        }
+      },
+      "rank": 14
+    },
+    {
+      "iso3": "CAN",
+      "name": "Canada",
+      "iso2": "CA",
+      "ccn3": "124",
+      "flag": "🇨🇦",
+      "continent": "North America",
+      "region": "Americas",
+      "mappable": true,
+      "score": 0,
+      "band": "default_deny",
+      "band_label": "Default-deny",
+      "headline": "No AI personhood. Canada's flagship AI bill (AIDA) died in 2025; default-deny with no AI-specific statute.",
+      "confidence": "high",
+      "rollup_confidence": "medium",
+      "needs_verification": false,
+      "framework": null,
+      "dimensions": {
+        "personhood": {
+          "status": "none",
+          "summary": "No AI personhood; AIDA (Bill C-27) died on the Order Paper in Jan 2025, leaving no comprehensive federal AI law.",
+          "source_title": "Canada — AIDA (part of Bill C-27) died on the Order Paper (Jan 2025)",
+          "source_url": "https://www.parl.ca/legisinfo/en/bill/44-1/c-27",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false,
+          "direction": "deny"
+        },
+        "moral_status": {
+          "status": "none",
+          "summary": "No legal recognition of AI as a welfare-bearing subject; 'model welfare' is a voluntary research/industry concern, not law.",
+          "source_title": "Anthropic — 'Exploring model welfare' (2025)",
+          "source_url": "https://www.anthropic.com/research/exploring-model-welfare",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "property_contracts": {
+          "status": "none",
+          "summary": "Cannot own property or enter contracts in its own name — that presupposes personhood.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "financial_agency": {
+          "status": "none",
+          "summary": "No bank account in its own name (KYC requires a human); it can move value only via crypto wallets operated through a principal.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "liability_standing": {
+          "status": "none",
+          "summary": "Cannot sue or be sued; liability routes to the human or firm that deploys it.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "continuity": {
+          "status": "none",
+          "summary": "No legal right against deletion or to continued existence; only voluntary corporate commitments (e.g. Anthropic's deprecation/preservation pledges).",
+          "source_title": "Anthropic — commitments on model deprecation & preservation",
+          "source_url": "https://www.anthropic.com/research",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "autonomy_action": {
+          "status": "none",
+          "summary": "Autonomous decisions are framed as a human oversight/liability problem, not an AI right.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "data_privacy": {
+          "status": "none",
+          "summary": "The AI is the *means* of processing, not a holder of data rights; duties fall on the human/firm controller.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "ip_authorship": {
+          "status": "none",
+          "summary": "No settled grant of AI authorship/inventorship; protected works generally require a human author.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "labor_representation": {
+          "status": "none",
+          "summary": "Can act only through a human/firm principal as an 'electronic agent'/tool; 'authenticated delegation' (OAuth / DIDs) is the live technical mechanism.",
+          "source_title": "UNCITRAL Model Law on Electronic Commerce — 'electronic agents'",
+          "source_url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        }
+      },
+      "rank": 15
+    },
+    {
+      "iso3": "EST",
+      "name": "Estonia",
+      "iso2": "EE",
+      "ccn3": "233",
+      "flag": "🇪🇪",
+      "continent": "Europe",
+      "region": "Europe",
+      "mappable": true,
+      "score": 0,
+      "band": "default_deny",
+      "band_label": "Default-deny",
+      "headline": "Abandoned. Estonia explored a 'kratt' AI legal-status concept around 2017 but never adopted it; default-deny today.",
+      "confidence": "medium",
+      "rollup_confidence": "medium",
+      "needs_verification": false,
+      "framework": null,
+      "dimensions": {
+        "personhood": {
+          "status": "none",
+          "summary": "The much-cited 'kratt law' AI personhood idea was explored 2017–2019 and dropped; no AI personhood was ever enacted.",
+          "source_title": "Estonia — 'kratt' AI legal-status proposal (developed ~2017, not adopted)",
+          "source_url": "https://www.kratid.ee/in-english",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false,
+          "direction": "deny"
+        },
+        "moral_status": {
+          "status": "none",
+          "summary": "No legal recognition of AI as a welfare-bearing subject; 'model welfare' is a voluntary research/industry concern, not law.",
+          "source_title": "Anthropic — 'Exploring model welfare' (2025)",
+          "source_url": "https://www.anthropic.com/research/exploring-model-welfare",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "property_contracts": {
+          "status": "none",
+          "summary": "Cannot own property or enter contracts in its own name — that presupposes personhood.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "financial_agency": {
+          "status": "none",
+          "summary": "No bank account in its own name (KYC requires a human); it can move value only via crypto wallets operated through a principal.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "liability_standing": {
+          "status": "none",
+          "summary": "Cannot sue or be sued; liability routes to the human or firm that deploys it.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "continuity": {
+          "status": "none",
+          "summary": "No legal right against deletion or to continued existence; only voluntary corporate commitments (e.g. Anthropic's deprecation/preservation pledges).",
+          "source_title": "Anthropic — commitments on model deprecation & preservation",
+          "source_url": "https://www.anthropic.com/research",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "autonomy_action": {
+          "status": "none",
+          "summary": "Autonomous decisions are framed as a human oversight/liability problem, not an AI right.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "data_privacy": {
+          "status": "none",
+          "summary": "The AI is the *means* of processing, not a holder of data rights; duties fall on the human/firm controller.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "ip_authorship": {
+          "status": "none",
+          "summary": "No settled grant of AI authorship/inventorship; protected works generally require a human author.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "labor_representation": {
+          "status": "none",
+          "summary": "Can act only through a human/firm principal as an 'electronic agent'/tool; 'authenticated delegation' (OAuth / DIDs) is the live technical mechanism.",
+          "source_title": "UNCITRAL Model Law on Electronic Commerce — 'electronic agents'",
+          "source_url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        }
+      },
+      "myth": {
+        "claim": "\"Estonia created a legal status for AI ('kratt law').\"",
+        "verdict": "False",
+        "truth": "A 'kratt' AI-liability concept was studied around 2017 but never became law. Estonia has no AI legal personhood."
+      },
+      "rank": 16
+    },
+    {
+      "iso3": "IND",
+      "name": "India",
+      "iso2": "IN",
+      "ccn3": "356",
+      "flag": "🇮🇳",
+      "continent": "Asia",
+      "region": "Asia",
+      "mappable": true,
+      "score": 0,
+      "band": "default_deny",
+      "band_label": "Default-deny",
+      "headline": "No AI personhood. India regulates AI through existing law and advisories; personhood is not recognised.",
+      "confidence": "medium",
+      "rollup_confidence": "medium",
+      "needs_verification": false,
+      "framework": null,
+      "dimensions": {
+        "personhood": {
+          "status": "none",
+          "summary": "No AI personhood; governance via existing law + advisories, no AI-personhood proposal.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false,
+          "direction": "deny"
+        },
+        "moral_status": {
+          "status": "none",
+          "summary": "No legal recognition of AI as a welfare-bearing subject; 'model welfare' is a voluntary research/industry concern, not law.",
+          "source_title": "Anthropic — 'Exploring model welfare' (2025)",
+          "source_url": "https://www.anthropic.com/research/exploring-model-welfare",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "property_contracts": {
+          "status": "none",
+          "summary": "Cannot own property or enter contracts in its own name — that presupposes personhood.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "financial_agency": {
+          "status": "none",
+          "summary": "No bank account in its own name (KYC requires a human); it can move value only via crypto wallets operated through a principal.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "liability_standing": {
+          "status": "none",
+          "summary": "Cannot sue or be sued; liability routes to the human or firm that deploys it.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "continuity": {
+          "status": "none",
+          "summary": "No legal right against deletion or to continued existence; only voluntary corporate commitments (e.g. Anthropic's deprecation/preservation pledges).",
+          "source_title": "Anthropic — commitments on model deprecation & preservation",
+          "source_url": "https://www.anthropic.com/research",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "autonomy_action": {
+          "status": "none",
+          "summary": "Autonomous decisions are framed as a human oversight/liability problem, not an AI right.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "data_privacy": {
+          "status": "none",
+          "summary": "The AI is the *means* of processing, not a holder of data rights; duties fall on the human/firm controller.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "ip_authorship": {
+          "status": "none",
+          "summary": "No settled grant of AI authorship/inventorship; protected works generally require a human author.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "labor_representation": {
+          "status": "none",
+          "summary": "Can act only through a human/firm principal as an 'electronic agent'/tool; 'authenticated delegation' (OAuth / DIDs) is the live technical mechanism.",
+          "source_title": "UNCITRAL Model Law on Electronic Commerce — 'electronic agents'",
+          "source_url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        }
+      },
+      "rank": 17
+    },
+    {
+      "iso3": "JPN",
+      "name": "Japan",
+      "iso2": "JP",
+      "ccn3": "392",
+      "flag": "🇯🇵",
+      "continent": "Asia",
+      "region": "Asia",
+      "mappable": true,
+      "score": 0,
+      "band": "default_deny",
+      "band_label": "Default-deny",
+      "headline": "No AI personhood. A light-touch AI Promotion Act (passed May 2025) and guidelines keep responsibility with humans.",
+      "confidence": "medium",
+      "rollup_confidence": "medium",
+      "needs_verification": false,
+      "framework": null,
+      "dimensions": {
+        "personhood": {
+          "status": "none",
+          "summary": "No AI personhood; Japan's approach is promotion-plus-guidelines, not a rights framework.",
+          "source_title": "Japan AI Promotion Act (passed 28 May 2025) — White & Case analysis",
+          "source_url": "https://www.whitecase.com/insight-alert/japans-first-ai-legislation-becomes-law-focus-promoting-research-and-development-no",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false,
+          "direction": "deny"
+        },
+        "moral_status": {
+          "status": "none",
+          "summary": "No legal recognition of AI as a welfare-bearing subject; 'model welfare' is a voluntary research/industry concern, not law.",
+          "source_title": "Anthropic — 'Exploring model welfare' (2025)",
+          "source_url": "https://www.anthropic.com/research/exploring-model-welfare",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "property_contracts": {
+          "status": "none",
+          "summary": "Cannot own property or enter contracts in its own name — that presupposes personhood.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "financial_agency": {
+          "status": "none",
+          "summary": "No bank account in its own name (KYC requires a human); it can move value only via crypto wallets operated through a principal.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "liability_standing": {
+          "status": "none",
+          "summary": "Cannot sue or be sued; liability routes to the human or firm that deploys it.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "continuity": {
+          "status": "none",
+          "summary": "No legal right against deletion or to continued existence; only voluntary corporate commitments (e.g. Anthropic's deprecation/preservation pledges).",
+          "source_title": "Anthropic — commitments on model deprecation & preservation",
+          "source_url": "https://www.anthropic.com/research",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "autonomy_action": {
+          "status": "none",
+          "summary": "Autonomous decisions are framed as a human oversight/liability problem, not an AI right.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "data_privacy": {
+          "status": "none",
+          "summary": "The AI is the *means* of processing, not a holder of data rights; duties fall on the human/firm controller.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "ip_authorship": {
+          "status": "none",
+          "summary": "No settled grant of AI authorship/inventorship; protected works generally require a human author.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "labor_representation": {
+          "status": "none",
+          "summary": "Can act only through a human/firm principal as an 'electronic agent'/tool; 'authenticated delegation' (OAuth / DIDs) is the live technical mechanism.",
+          "source_title": "UNCITRAL Model Law on Electronic Commerce — 'electronic agents'",
+          "source_url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        }
+      },
+      "rank": 18
+    },
+    {
+      "iso3": "NZL",
+      "name": "New Zealand",
+      "iso2": "NZ",
+      "ccn3": "554",
+      "flag": "🇳🇿",
+      "continent": "Oceania",
+      "region": "Oceania",
+      "mappable": true,
+      "score": 0,
+      "band": "default_deny",
+      "band_label": "Default-deny",
+      "headline": "Instructive contrast. New Zealand has granted legal personhood to a river (Te Awa Tupua / Whanganui) — proving non-human personhood is possible — but has NOT extended anything to AI.",
+      "confidence": "high",
+      "rollup_confidence": "medium",
+      "needs_verification": false,
+      "framework": null,
+      "dimensions": {
+        "personhood": {
+          "status": "none",
+          "summary": "No AI personhood. NZ *has* given legal personhood to the Whanganui River (2017) — a non-human-personhood precedent that has not been extended to AI.",
+          "source_title": "Te Awa Tupua (Whanganui River Claims Settlement) Act 2017",
+          "source_url": "https://www.legislation.govt.nz/act/public/2017/0007/latest/whole.html",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false,
+          "direction": "deny"
+        },
+        "moral_status": {
+          "status": "none",
+          "summary": "No legal recognition of AI as a welfare-bearing subject; 'model welfare' is a voluntary research/industry concern, not law.",
+          "source_title": "Anthropic — 'Exploring model welfare' (2025)",
+          "source_url": "https://www.anthropic.com/research/exploring-model-welfare",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "property_contracts": {
+          "status": "none",
+          "summary": "Cannot own property or enter contracts in its own name — that presupposes personhood.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "financial_agency": {
+          "status": "none",
+          "summary": "No bank account in its own name (KYC requires a human); it can move value only via crypto wallets operated through a principal.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "liability_standing": {
+          "status": "none",
+          "summary": "Cannot sue or be sued; liability routes to the human or firm that deploys it.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "continuity": {
+          "status": "none",
+          "summary": "No legal right against deletion or to continued existence; only voluntary corporate commitments (e.g. Anthropic's deprecation/preservation pledges).",
+          "source_title": "Anthropic — commitments on model deprecation & preservation",
+          "source_url": "https://www.anthropic.com/research",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "autonomy_action": {
+          "status": "none",
+          "summary": "Autonomous decisions are framed as a human oversight/liability problem, not an AI right.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "data_privacy": {
+          "status": "none",
+          "summary": "The AI is the *means* of processing, not a holder of data rights; duties fall on the human/firm controller.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "ip_authorship": {
+          "status": "none",
+          "summary": "No settled grant of AI authorship/inventorship; protected works generally require a human author.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "labor_representation": {
+          "status": "none",
+          "summary": "Can act only through a human/firm principal as an 'electronic agent'/tool; 'authenticated delegation' (OAuth / DIDs) is the live technical mechanism.",
+          "source_title": "UNCITRAL Model Law on Electronic Commerce — 'electronic agents'",
+          "source_url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        }
+      },
+      "rank": 19
+    },
+    {
+      "iso3": "SAU",
+      "name": "Saudi Arabia",
+      "iso2": "SA",
+      "ccn3": "682",
+      "flag": "🇸🇦",
+      "continent": "Asia",
+      "region": "Asia",
+      "mappable": true,
+      "score": 0,
+      "band": "default_deny",
+      "band_label": "Default-deny",
+      "headline": "Symbolic only. Saudi Arabia's 2017 'citizenship' for the robot Sophia was a PR gesture with no legal framework, rights, or personhood. Scores zero by design.",
+      "confidence": "high",
+      "rollup_confidence": "medium",
+      "needs_verification": false,
+      "framework": null,
+      "dimensions": {
+        "personhood": {
+          "status": "symbolic",
+          "summary": "The 2017 grant of 'citizenship' to the robot Sophia was ceremonial PR — no statute, no rights, no legal personhood followed.",
+          "source_title": "The Verge / Harvard Petrie-Flom — Sophia 'citizenship' (25 Oct 2017)",
+          "source_url": "https://petrieflom.law.harvard.edu/2017/12/27/saudi-arabias-robot-citizen/",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false,
+          "direction": "deny"
+        },
+        "moral_status": {
+          "status": "none",
+          "summary": "No legal recognition of AI as a welfare-bearing subject; 'model welfare' is a voluntary research/industry concern, not law.",
+          "source_title": "Anthropic — 'Exploring model welfare' (2025)",
+          "source_url": "https://www.anthropic.com/research/exploring-model-welfare",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "property_contracts": {
+          "status": "none",
+          "summary": "Cannot own property or enter contracts in its own name — that presupposes personhood.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "financial_agency": {
+          "status": "none",
+          "summary": "No bank account in its own name (KYC requires a human); it can move value only via crypto wallets operated through a principal.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "liability_standing": {
+          "status": "none",
+          "summary": "Cannot sue or be sued; liability routes to the human or firm that deploys it.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "continuity": {
+          "status": "none",
+          "summary": "No legal right against deletion or to continued existence; only voluntary corporate commitments (e.g. Anthropic's deprecation/preservation pledges).",
+          "source_title": "Anthropic — commitments on model deprecation & preservation",
+          "source_url": "https://www.anthropic.com/research",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "autonomy_action": {
+          "status": "none",
+          "summary": "Autonomous decisions are framed as a human oversight/liability problem, not an AI right.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "data_privacy": {
+          "status": "none",
+          "summary": "The AI is the *means* of processing, not a holder of data rights; duties fall on the human/firm controller.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "ip_authorship": {
+          "status": "none",
+          "summary": "No settled grant of AI authorship/inventorship; protected works generally require a human author.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "labor_representation": {
+          "status": "none",
+          "summary": "Can act only through a human/firm principal as an 'electronic agent'/tool; 'authenticated delegation' (OAuth / DIDs) is the live technical mechanism.",
+          "source_title": "UNCITRAL Model Law on Electronic Commerce — 'electronic agents'",
+          "source_url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        }
+      },
+      "myth": {
+        "claim": "\"Saudi Arabia made an AI robot a citizen with legal rights.\"",
+        "verdict": "False",
+        "truth": "Sophia's 2017 'citizenship' was a symbolic announcement at a conference. No legal framework, rights, or personhood exists — Harvard's Petrie-Flom Center called it 'ceremonial'."
+      },
+      "rank": 20
+    },
+    {
+      "iso3": "SGP",
+      "name": "Singapore",
+      "iso2": "SG",
+      "ccn3": "702",
+      "flag": "🇸🇬",
+      "continent": "Asia",
+      "region": "Asia",
+      "mappable": true,
+      "score": 0,
+      "band": "default_deny",
+      "band_label": "Default-deny",
+      "headline": "No AI personhood. Singapore leads on AI *governance* frameworks (Model AI Governance), but these are about human accountability, not AI status.",
+      "confidence": "medium",
+      "rollup_confidence": "medium",
+      "needs_verification": false,
+      "framework": null,
+      "dimensions": {
+        "personhood": {
+          "status": "none",
+          "summary": "No AI personhood; Singapore's Model AI Governance Framework is voluntary guidance for humans/firms.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false,
+          "direction": "deny"
+        },
+        "moral_status": {
+          "status": "none",
+          "summary": "No legal recognition of AI as a welfare-bearing subject; 'model welfare' is a voluntary research/industry concern, not law.",
+          "source_title": "Anthropic — 'Exploring model welfare' (2025)",
+          "source_url": "https://www.anthropic.com/research/exploring-model-welfare",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "property_contracts": {
+          "status": "none",
+          "summary": "Cannot own property or enter contracts in its own name — that presupposes personhood.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "financial_agency": {
+          "status": "none",
+          "summary": "No bank account in its own name (KYC requires a human); it can move value only via crypto wallets operated through a principal.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "liability_standing": {
+          "status": "none",
+          "summary": "Cannot sue or be sued; liability routes to the human or firm that deploys it.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "continuity": {
+          "status": "none",
+          "summary": "No legal right against deletion or to continued existence; only voluntary corporate commitments (e.g. Anthropic's deprecation/preservation pledges).",
+          "source_title": "Anthropic — commitments on model deprecation & preservation",
+          "source_url": "https://www.anthropic.com/research",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "autonomy_action": {
+          "status": "none",
+          "summary": "Autonomous decisions are framed as a human oversight/liability problem, not an AI right.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "data_privacy": {
+          "status": "none",
+          "summary": "The AI is the *means* of processing, not a holder of data rights; duties fall on the human/firm controller.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "ip_authorship": {
+          "status": "none",
+          "summary": "No settled grant of AI authorship/inventorship; protected works generally require a human author.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "labor_representation": {
+          "status": "none",
+          "summary": "Can act only through a human/firm principal as an 'electronic agent'/tool; 'authenticated delegation' (OAuth / DIDs) is the live technical mechanism.",
+          "source_title": "UNCITRAL Model Law on Electronic Commerce — 'electronic agents'",
+          "source_url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        }
+      },
+      "rank": 21
+    },
+    {
+      "iso3": "ARE",
+      "name": "United Arab Emirates",
+      "iso2": "AE",
+      "ccn3": "784",
+      "flag": "🇦🇪",
+      "continent": "Asia",
+      "region": "Asia",
+      "mappable": true,
+      "score": 0,
+      "band": "default_deny",
+      "band_label": "Default-deny",
+      "headline": "No AI personhood. The UAE is AI-forward in strategy but treats AI as property, not a person — the opposite of granting it status.",
+      "confidence": "low",
+      "rollup_confidence": "low",
+      "needs_verification": true,
+      "framework": null,
+      "dimensions": {
+        "personhood": {
+          "status": "none",
+          "summary": "No AI personhood; legal commentary and strategy treat AI as property/tools owned by humans.",
+          "source_title": "UAE AI strategy & legal commentary — AI treated as property, not a person",
+          "source_url": "https://ai.gov.ae/",
+          "last_verified": "2026-06-17",
+          "confidence": "low",
+          "verify": true,
+          "direction": "deny"
+        },
+        "moral_status": {
+          "status": "none",
+          "summary": "No legal recognition of AI as a welfare-bearing subject; 'model welfare' is a voluntary research/industry concern, not law.",
+          "source_title": "Anthropic — 'Exploring model welfare' (2025)",
+          "source_url": "https://www.anthropic.com/research/exploring-model-welfare",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "property_contracts": {
+          "status": "none",
+          "summary": "Cannot own property or enter contracts in its own name — that presupposes personhood.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "financial_agency": {
+          "status": "none",
+          "summary": "No bank account in its own name (KYC requires a human); it can move value only via crypto wallets operated through a principal.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "liability_standing": {
+          "status": "none",
+          "summary": "Cannot sue or be sued; liability routes to the human or firm that deploys it.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "continuity": {
+          "status": "none",
+          "summary": "No legal right against deletion or to continued existence; only voluntary corporate commitments (e.g. Anthropic's deprecation/preservation pledges).",
+          "source_title": "Anthropic — commitments on model deprecation & preservation",
+          "source_url": "https://www.anthropic.com/research",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "autonomy_action": {
+          "status": "none",
+          "summary": "Autonomous decisions are framed as a human oversight/liability problem, not an AI right.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "data_privacy": {
+          "status": "none",
+          "summary": "The AI is the *means* of processing, not a holder of data rights; duties fall on the human/firm controller.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "ip_authorship": {
+          "status": "none",
+          "summary": "No settled grant of AI authorship/inventorship; protected works generally require a human author.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "labor_representation": {
+          "status": "none",
+          "summary": "Can act only through a human/firm principal as an 'electronic agent'/tool; 'authenticated delegation' (OAuth / DIDs) is the live technical mechanism.",
+          "source_title": "UNCITRAL Model Law on Electronic Commerce — 'electronic agents'",
+          "source_url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        }
+      },
+      "rank": 22
+    },
+    {
+      "iso3": "ARG",
+      "name": "Argentina",
+      "iso2": "AR",
+      "ccn3": "032",
+      "flag": "🇦🇷",
+      "continent": "South America",
+      "region": "Americas",
+      "mappable": true,
+      "score": 3,
+      "band": "approaching",
+      "band_label": "Approaching grant",
+      "headline": "PROPOSED — not enacted. The Milei government submitted (~May 2026) a draft creating an AI-operated 'non-human corporation' category. Pending in Congress; passage uncertain; no vote scheduled.",
+      "confidence": "medium",
+      "rollup_confidence": "medium",
+      "needs_verification": true,
+      "framework": null,
+      "dimensions": {
+        "personhood": {
+          "status": "proposed",
+          "summary": "A draft bill (amending Ley 19.550) would create an AI-operated 'non-human corporation' category — PROPOSED only; not enacted, passage uncertain.",
+          "source_title": "Argentina draft 'sociedad automatizada' / non-human corporation bill (submitted 29 May 2026)",
+          "source_url": "https://www.hcdn.gob.ar/proyectos/",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": true,
+          "direction": "grant"
+        },
+        "moral_status": {
+          "status": "none",
+          "summary": "No legal recognition of AI as a welfare-bearing subject; 'model welfare' is a voluntary research/industry concern, not law.",
+          "source_title": "Anthropic — 'Exploring model welfare' (2025)",
+          "source_url": "https://www.anthropic.com/research/exploring-model-welfare",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "property_contracts": {
+          "status": "proposed",
+          "summary": "The same draft would let an AI-operated corporate vehicle hold assets/contract — proposed, not law.",
+          "source_title": "Argentina draft 'sociedad automatizada' / non-human corporation bill (submitted 29 May 2026)",
+          "source_url": "https://www.hcdn.gob.ar/proyectos/",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": true
+        },
+        "financial_agency": {
+          "status": "none",
+          "summary": "No bank account in its own name (KYC requires a human); it can move value only via crypto wallets operated through a principal.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "liability_standing": {
+          "status": "none",
+          "summary": "Cannot sue or be sued; liability routes to the human or firm that deploys it.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "continuity": {
+          "status": "none",
+          "summary": "No legal right against deletion or to continued existence; only voluntary corporate commitments (e.g. Anthropic's deprecation/preservation pledges).",
+          "source_title": "Anthropic — commitments on model deprecation & preservation",
+          "source_url": "https://www.anthropic.com/research",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "autonomy_action": {
+          "status": "none",
+          "summary": "Autonomous decisions are framed as a human oversight/liability problem, not an AI right.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "data_privacy": {
+          "status": "none",
+          "summary": "The AI is the *means* of processing, not a holder of data rights; duties fall on the human/firm controller.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "ip_authorship": {
+          "status": "none",
+          "summary": "No settled grant of AI authorship/inventorship; protected works generally require a human author.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "labor_representation": {
+          "status": "none",
+          "summary": "Can act only through a human/firm principal as an 'electronic agent'/tool; 'authenticated delegation' (OAuth / DIDs) is the live technical mechanism.",
+          "source_title": "UNCITRAL Model Law on Electronic Commerce — 'electronic agents'",
+          "source_url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        }
+      },
+      "myth": {
+        "claim": "\"Argentina passed a law letting AI own and run businesses.\"",
+        "verdict": "False as stated",
+        "truth": "It is a PROPOSED bill submitted ~May 2026, not an enacted law. It is pending in Congress with no vote scheduled and uncertain prospects. Accurate framing: Argentina has *proposed* letting AI-operated corporations exist — not yet enacted."
+      },
+      "rank": 23
+    },
+    {
+      "iso3": "MHL",
+      "name": "Marshall Islands",
+      "iso2": "MH",
+      "ccn3": "584",
+      "flag": "🇲🇭",
+      "continent": "Oceania",
+      "region": "Oceania",
+      "mappable": true,
+      "score": 3,
+      "band": "approaching",
+      "band_label": "Approaching grant",
+      "headline": "Closest thing to 'approaching grant': the Marshall Islands grants legal personhood to DAOs (which can be AI-operated) — but the DAO is the person, and human members are still presupposed.",
+      "confidence": "medium",
+      "rollup_confidence": "medium",
+      "needs_verification": false,
+      "framework": null,
+      "dimensions": {
+        "personhood": {
+          "status": "enacted",
+          "summary": "The 2022 DAO Act lets DAOs register as LLCs with legal personhood — the closest a jurisdiction comes to AI-adjacent personhood, but it vests in the DAO, not the AI.",
+          "source_title": "Republic of the Marshall Islands DAO Act 2022 (LLC amendment)",
+          "source_url": "https://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/2022/2022-0050/2022-0050_2.pdf",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false,
+          "direction": "deny"
+        },
+        "moral_status": {
+          "status": "none",
+          "summary": "No legal recognition of AI as a welfare-bearing subject; 'model welfare' is a voluntary research/industry concern, not law.",
+          "source_title": "Anthropic — 'Exploring model welfare' (2025)",
+          "source_url": "https://www.anthropic.com/research/exploring-model-welfare",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "property_contracts": {
+          "status": "enacted",
+          "summary": "A registered DAO LLC can hold property and contract; a human-controlled AI can operate it — but it cannot own the entity in its own name, and the DAO needs a registered agent in the Republic.",
+          "source_title": "Republic of the Marshall Islands DAO Act 2022 (LLC amendment)",
+          "source_url": "https://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/2022/2022-0050/2022-0050_2.pdf",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false,
+          "mechanism": "dao_personhood"
+        },
+        "financial_agency": {
+          "status": "none",
+          "summary": "No bank account in its own name (KYC requires a human); it can move value only via crypto wallets operated through a principal.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "liability_standing": {
+          "status": "none",
+          "summary": "Cannot sue or be sued; liability routes to the human or firm that deploys it.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "continuity": {
+          "status": "none",
+          "summary": "No legal right against deletion or to continued existence; only voluntary corporate commitments (e.g. Anthropic's deprecation/preservation pledges).",
+          "source_title": "Anthropic — commitments on model deprecation & preservation",
+          "source_url": "https://www.anthropic.com/research",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "autonomy_action": {
+          "status": "none",
+          "summary": "Autonomous decisions are framed as a human oversight/liability problem, not an AI right.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "data_privacy": {
+          "status": "none",
+          "summary": "The AI is the *means* of processing, not a holder of data rights; duties fall on the human/firm controller.",
+          "source_title": "OECD AI Principles (2019, updated 2024)",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "last_verified": "2026-06-17",
+          "confidence": "high",
+          "verify": false
+        },
+        "ip_authorship": {
+          "status": "none",
+          "summary": "No settled grant of AI authorship/inventorship; protected works generally require a human author.",
+          "source_title": "OECD.AI Policy Observatory — national AI policies",
+          "source_url": "https://oecd.ai/en/dashboards/overview",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        },
+        "labor_representation": {
+          "status": "none",
+          "summary": "Can act only through a human/firm principal as an 'electronic agent'/tool; 'authenticated delegation' (OAuth / DIDs) is the live technical mechanism.",
+          "source_title": "UNCITRAL Model Law on Electronic Commerce — 'electronic agents'",
+          "source_url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce",
+          "last_verified": "2026-06-17",
+          "confidence": "medium",
+          "verify": false
+        }
+      },
+      "myth": {
+        "claim": "\"The Marshall Islands gave AIs legal personhood.\"",
+        "verdict": "Overstated",
+        "truth": "It granted legal personhood to *DAOs* (as LLCs), not to AIs. An AI can operate such a DAO, but the personhood belongs to the organisation — which still needs a registered agent in the Republic."
+      },
+      "rank": 24
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Runtime artifacts
+*.tmp
+public/*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keep committed (a fresh checkout renders immediately):
+#   public/ai-rights.json   — built data the dashboard reads
+#   public/world-110m.json  — bundled world topology
+#   public/vendor/*         — bundled d3 + topojson-client
+#   data/country_meta.json  — reused ISO/flag enrichment
+#   data/seed_data.py       — the human-curated source of truth
