@@ -526,10 +526,14 @@ function renderWorld() {
 
   // STATUS vs AGENCY taxonomy columns
   const byFam = (fam) => DIMENSIONS.filter((d) => d.family === fam);
+  // No leading numbers here: the columns group by family, so the canonical 1–10
+  // taxonomy order splits into a non-sequential set (1,3,5,6,9 / 4,7,8,10) that
+  // reads as if items are missing. The labels stand on their own; the numbered
+  // 1→10 view lives in the per-country dimension grid.
   const col = (title, fam, blurb) =>
     `<div class="tax-col tax-${fam.toLowerCase()}"><h4>${esc(title)}</h4>` +
     `<p class="tax-blurb">${esc(blurb)}</p><ul>` +
-    byFam(fam).map((d) => `<li><b>${d.num}. ${esc(d.label)}</b><span>${esc(d.question)}</span></li>`).join("") +
+    byFam(fam).map((d) => `<li><b>${esc(d.label)}</b><span>${esc(d.question)}</span></li>`).join("") +
     `</ul></div>`;
   const taxonomy = `<div class="detail-section-head"><h3>What rights would an AI need to "live"?</h3></div>` +
     `<div class="tax-wrap">` +
