@@ -345,6 +345,7 @@ JURISDICTIONS = [
     eu_member("ROU", "Romania — EU AI Act applies; no AI personhood, duties on humans."),
     eu_member("SVK", "Slovakia — EU AI Act applies; no AI personhood, duties on humans."),
     eu_member("SVN", "Slovenia — EU AI Act applies; no AI personhood, duties on humans."),
+    eu_member("GUF", "French Guiana — an EU outermost region; the EU AI Act applies in full via France; no AI personhood."),
     # Estonia is an EU member (so the AI Act applies — score −3), but it's also the
     # famous "kratt law" case: an AI-legal-status idea explored 2017–2019, never adopted.
     juris(

@@ -67,14 +67,30 @@ cell ever scores non-zero.
 ## Data
 
 There is **no** free, machine-readable, per-country AI-law dataset (no
-Ember-equivalent). The v1 data layer is therefore **hand-curated**: ~24
-jurisdictions, every cell sourced. Country names, flags, and ISO/numeric codes
-are reused from the energy-dashboard's [mledoze/countries](https://github.com/mledoze/countries)
+Ember-equivalent), so the data layer is built in two honest tiers — and together
+they cover **every mappable country** (only Antarctica stays grey):
+
+1. **High-signal curated tier** (`data/seed_data.py`) — ~43 jurisdictions
+   individually hand-authored: the EU-27 (AI Act bloc), the US (with its
+   sub-national state bans / DAO statutes), the UK, China, Argentina, the
+   Marshall Islands, and the symbolic/contrast cases. Every cell hand-sourced.
+2. **Researched baseline tier** (`data/world_baseline.json`) — the remaining
+   ~133 countries, assessed by a multi-agent research workflow. The baseline is
+   the honest default-deny truth (no country has enacted AI personhood); a
+   country is only *elevated* above it on hard evidence of an **enacted, binding**
+   AI law, and **every** non-baseline claim was adversarially verified (default:
+   downgrade), with a completeness critic sweeping for missed laws. This surfaced
+   real 2025–26 enactments (Kazakhstan, Vietnam, Peru) and authorship-denial
+   rulings (Switzerland, Israel, Mexico, Ukraine).
+
+Country names, flags, and ISO/numeric codes are reused from the
+energy-dashboard's [mledoze/countries](https://github.com/mledoze/countries)
 enrichment (`data/country_meta.json`); the world map is
 [world-atlas](https://github.com/topojson/world-atlas) `countries-110m` (bundled).
 
-- `data/seed_data.py` — the human-curated source of truth (facts + taxonomy + scoring inputs).
-- `data/build_data.py` — validates, computes scores, writes `public/ai-rights.json`.
+- `data/seed_data.py` — the hand-curated source of truth (facts + taxonomy + scoring inputs).
+- `data/world_baseline.json` — the researched baseline for the rest of the world.
+- `data/build_data.py` — merges both tiers, validates, computes scores, writes `public/ai-rights.json`.
 
 > **Phase 2** (not built yet): a periodic scrape of OECD.AI + the CoE CETS 225
 > treaty chart + LLM extraction over White & Case / DLA Piper / IAPP, drafting a

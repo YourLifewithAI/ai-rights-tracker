@@ -6,6 +6,9 @@ __pycache__/
 *.tmp
 public/*.tmp
 
+# Scratch files (regenerable scouting output)
+data/_*.json
+
 # OS
 .DS_Store
 Thumbs.db
