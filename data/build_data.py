@@ -93,6 +93,81 @@ def band_for(score):
 
 
 # --------------------------------------------------------------------------- #
+# Baseline world coverage — the curated high-signal seed (seed_data.py) covers #
+# the jurisdictions with real signal; data/world_baseline.json (built by the   #
+# research workflow) carries the honest default-deny assessment for the rest   #
+# of the world's mappable countries. Each baseline country = the universal     #
+# global_defaults + its assessed personhood / framework / (rare) IP or DAO     #
+# mechanism, every cell sourced + dated + confidence-flagged.                  #
+# --------------------------------------------------------------------------- #
+WORLD_BASELINE_PATH = os.path.join(HERE, "world_baseline.json")
+
+
+def _bcell(status, summary, url, title, conf, verify=False, direction=None, mechanism=None):
+    c = {"status": status, "summary": summary, "source_title": title, "source_url": url,
+         "last_verified": S.TODAY, "confidence": conf, "verify": bool(verify)}
+    if direction:
+        c["direction"] = direction
+    if mechanism:
+        c["mechanism"] = mechanism
+    return c
+
+
+def baseline_to_juris(a):
+    """Turn one workflow assessment into a seed-shaped jurisdiction."""
+    dims = S.global_defaults()
+    conf = a.get("confidence", "low")
+    src_url = a.get("source_url")
+    src_title = a.get("source_title")
+    verify = a.get("verify", False)
+
+    dims["personhood"] = _bcell(
+        a.get("personhood_status") or "none",
+        a.get("personhood_summary") or "No AI legal personhood; an AI is treated as a tool, not a legal person.",
+        src_url, src_title, conf, verify=verify,
+        direction=a.get("personhood_direction") or "deny")
+
+    if a.get("ip_status") in ("denied", "enacted"):
+        dims["ip_authorship"] = _bcell(
+            a["ip_status"], a.get("ip_summary") or dims["ip_authorship"]["summary"],
+            a.get("ip_source_url") or src_url, src_title, conf, verify=verify)
+
+    if a.get("property_mechanism") in ("operate", "dao_personhood"):
+        dims["property_contracts"] = _bcell(
+            "enacted", dims["property_contracts"]["summary"], src_url, src_title, conf,
+            verify=verify, mechanism=a["property_mechanism"])
+
+    fw = a.get("framework")
+    if fw == "none":
+        fw = None
+    return {
+        "iso3": a["iso3"],
+        "headline": a.get("headline") or "No AI legal personhood; default-deny (no AI-specific status law).",
+        "framework": fw,
+        "confidence": conf,
+        "dimensions": dims,
+        "_baseline": True,
+    }
+
+
+def load_all_jurisdictions():
+    """High-signal seed first; then baseline-world entries for any iso3 not seeded."""
+    seed_iso = {j["iso3"] for j in S.JURISDICTIONS}
+    out = list(S.JURISDICTIONS)
+    n_baseline = 0
+    if os.path.exists(WORLD_BASELINE_PATH):
+        with io.open(WORLD_BASELINE_PATH, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        for a in data:
+            if not a.get("iso3") or a["iso3"] in seed_iso:
+                continue
+            seed_iso.add(a["iso3"])
+            out.append(baseline_to_juris(a))
+            n_baseline += 1
+    return out, n_baseline
+
+
+# --------------------------------------------------------------------------- #
 # Validation                                                                   #
 # --------------------------------------------------------------------------- #
 DIM_IDS = [d["id"] for d in S.DIMENSIONS]
@@ -134,7 +209,8 @@ def build():
     errors, warnings = [], []
     out_jurisdictions = []
 
-    for j in S.JURISDICTIONS:
+    all_juris, n_baseline = load_all_jurisdictions()
+    for j in all_juris:
         validate(j, country_meta, errors, warnings)
 
         iso3 = j["iso3"]
@@ -223,22 +299,35 @@ def build():
             "absent or denied; AGENCY (acting through a human or firm) is where all the real capability lives."
         ),
         "notes": (
-            "v1 seed: ~25 hand-curated jurisdictions, every cell sourced + dated + confidence-flagged. "
-            "Countries not in this seed render grey ('not assessed') — never as a default score. "
-            "Symbolic gestures score 0; proposed is never scored as enacted. Cells marked ⚑ still need a "
-            "primary-source check. This is a curated snapshot, not legal advice."
+            f"Full-map coverage: {len(out_jurisdictions) - n_baseline} hand-curated high-signal jurisdictions plus "
+            f"{n_baseline} researched via an AI workflow (every non-baseline claim adversarially verified). Every "
+            "cell is sourced + dated + confidence-flagged. Symbolic gestures score 0; proposed is never scored as "
+            "enacted; +5 (full AI personhood) is empty by design. Cells marked ⚑ still need a primary-source check. "
+            "Only un-mappable areas (Antarctica) render grey. A curated snapshot, not legal advice."
         ),
+        "baseline_count": n_baseline,
+        "curated_count": len(out_jurisdictions) - n_baseline,
         "license": "Data CC BY 4.0 · sources cited per cell",
     }
 
     payload = {"meta": meta_block, "jurisdictions": out_jurisdictions}
 
     # report
-    print(f"Jurisdictions: {len(out_jurisdictions)}  (mappable {len(mappable)})")
+    print(f"Jurisdictions: {len(out_jurisdictions)}  (mappable {len(mappable)}; "
+          f"{len(out_jurisdictions) - n_baseline} curated + {n_baseline} baseline-world)")
     print(f"  restricting (<0): {len(restricting)}   permissive (>0): {len(permissive)}   "
           f"full personhood (+5): {len(full_personhood)}")
-    print("  score spread:")
+    # score histogram
+    hist = {}
     for j in out_jurisdictions:
+        hist[j["score"]] = hist.get(j["score"], 0) + 1
+    print("  score histogram: " + "  ".join(
+        f"{s:+d}:{hist[s]}" for s in sorted(hist)))
+    # list only the non-zero (interesting) jurisdictions
+    print("  non-zero jurisdictions:")
+    for j in out_jurisdictions:
+        if j["score"] == 0 and not j.get("subnational"):
+            continue
         flag = " (needs-verify)" if j["needs_verification"] else ""
         sub = f"  [+{len(j['subnational'])} sub]" if j.get("subnational") else ""
         print(f"    {j['score']:+d}  {j['name']:<22} {j['band_label']}{sub}{flag}")

@@ -327,6 +327,43 @@ JURISDICTIONS = [
     eu_member("POL", "Poland — EU AI Act applies; no AI personhood."),
     eu_member("SWE", "Sweden — EU AI Act applies; no AI personhood."),
     eu_member("IRL", "Ireland — EU AI Act applies; lead GDPR regulator for many AI firms; no AI personhood."),
+    eu_member("AUT", "Austria — EU AI Act applies; no AI personhood, duties on humans."),
+    eu_member("BEL", "Belgium — EU AI Act applies; no AI personhood, duties on humans."),
+    eu_member("BGR", "Bulgaria — EU AI Act applies; no AI personhood, duties on humans."),
+    eu_member("HRV", "Croatia — EU AI Act applies; no AI personhood, duties on humans."),
+    eu_member("CYP", "Cyprus — EU AI Act applies; no AI personhood, duties on humans."),
+    eu_member("CZE", "Czechia — EU AI Act applies; no AI personhood, duties on humans."),
+    eu_member("DNK", "Denmark — EU AI Act applies; no AI personhood, duties on humans."),
+    eu_member("FIN", "Finland — EU AI Act applies; no AI personhood, duties on humans."),
+    eu_member("GRC", "Greece — EU AI Act applies; no AI personhood, duties on humans."),
+    eu_member("HUN", "Hungary — EU AI Act applies; no AI personhood, duties on humans."),
+    eu_member("LVA", "Latvia — EU AI Act applies; no AI personhood, duties on humans."),
+    eu_member("LTU", "Lithuania — EU AI Act applies; no AI personhood, duties on humans."),
+    eu_member("LUX", "Luxembourg — EU AI Act applies; no AI personhood, duties on humans."),
+    eu_member("MLT", "Malta — EU AI Act applies; no AI personhood, duties on humans."),
+    eu_member("PRT", "Portugal — EU AI Act applies; no AI personhood, duties on humans."),
+    eu_member("ROU", "Romania — EU AI Act applies; no AI personhood, duties on humans."),
+    eu_member("SVK", "Slovakia — EU AI Act applies; no AI personhood, duties on humans."),
+    eu_member("SVN", "Slovenia — EU AI Act applies; no AI personhood, duties on humans."),
+    # Estonia is an EU member (so the AI Act applies — score −3), but it's also the
+    # famous "kratt law" case: an AI-legal-status idea explored 2017–2019, never adopted.
+    juris(
+        "EST",
+        "Estonia — EU AI Act applies (no AI personhood). Famous for the 'kratt law' — an AI legal-status "
+        "concept explored 2017–2019 that was never adopted.",
+        {**eu_overrides(),
+         "personhood": cell(
+             "denied", "The EU AI Act anchors duties to humans and rejects 'electronic personhood'. Estonia's own "
+             "'kratt law' AI legal-status idea (explored 2017–2019) was dropped — never enacted.",
+             "eu_ai_act", confidence="high", direction="deny")},
+        framework="forecloses_personhood", confidence="high",
+        myth={
+            "claim": "\"Estonia created a legal status for AI ('kratt law').\"",
+            "verdict": "False",
+            "truth": "A 'kratt' AI-liability/personhood concept was studied 2017–2019 but never became law. Estonia "
+                     "has no AI legal personhood — and as an EU member it is governed by the AI Act, which rejects it.",
+        },
+    ),
 
     # ---- United States (federal posture; states diverge — see subnational) ----
     juris(
@@ -577,24 +614,6 @@ JURISDICTIONS = [
             "verdict": "False",
             "truth": "Sophia's 2017 'citizenship' was a symbolic announcement at a conference. No legal framework, "
                      "rights, or personhood exists — Harvard's Petrie-Flom Center called it 'ceremonial'.",
-        },
-    ),
-
-    juris(
-        "EST",
-        "Abandoned. Estonia explored a 'kratt' AI legal-status concept around 2017 but never adopted it; default-deny today.",
-        {
-            "personhood": cell(
-                "none", "The much-cited 'kratt law' AI personhood idea was explored 2017–2019 and dropped; no AI "
-                "personhood was ever enacted.",
-                "ee_kratt", confidence="medium", direction="deny"),
-        },
-        confidence="medium",
-        myth={
-            "claim": "\"Estonia created a legal status for AI ('kratt law').\"",
-            "verdict": "False",
-            "truth": "A 'kratt' AI-liability concept was studied around 2017 but never became law. Estonia has no "
-                     "AI legal personhood.",
         },
     ),
 
