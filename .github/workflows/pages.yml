@@ -1,9 +1,14 @@
 name: Deploy tracker to GitHub Pages
 
-# Publishes public/ to GitHub Pages on every push to main, plus a manual trigger.
+# Publishes public/ to GitHub Pages.
+#
+# Auto-deploy on push is intentionally DISABLED for now — the repo is public but
+# the live site is not yet enabled. TO GO LIVE: enable GitHub Pages
+# (Settings → Pages → Source: "GitHub Actions"), then uncomment the push trigger
+# below (or just run this workflow manually from the Actions tab).
 on:
-  push:
-    branches: [main]
+  # push:
+  #   branches: [main]
   workflow_dispatch:
 
 permissions:
